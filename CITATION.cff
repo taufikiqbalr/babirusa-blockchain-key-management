@@ -4,6 +4,7 @@ title: "Babirusa-inspired architecture optimization for hierarchical blockchain-
 type: software
 version: "2026.12.05-revision027"
 date-released: "2026-12-05"
+license: MIT
 repository-code: "https://github.com/taufikiqbalr/babirusa-blockchain-key-management"
 url: "https://github.com/taufikiqbalr/babirusa-blockchain-key-management"
 authors:

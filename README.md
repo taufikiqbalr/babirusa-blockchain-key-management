@@ -103,6 +103,8 @@ Complete per-record discrete-event journals (several gigabytes across all cohort
 
 ---
 
-## Funding & Citation
+## Funding, License & Citation
 
-This work was supported by Universitas Indonesia through the Indonesian Collaborative Research (RKI) program (Grant `PKS-624/UN2.R/HKP.05/2025`) and the Indonesia Endowment Fund for Education (LPDP). Please see [`CITATION.cff`](CITATION.cff) for citation metadata.
+This work was supported by Universitas Indonesia through the Indonesian Collaborative Research (RKI) program (Grant `PKS-624/UN2.R/HKP.05/2025`) and the Indonesia Endowment Fund for Education (LPDP).
+
+This repository is released under the **MIT License** — see [`LICENSE`](LICENSE) for details. Please see [`CITATION.cff`](CITATION.cff) for citation metadata.
