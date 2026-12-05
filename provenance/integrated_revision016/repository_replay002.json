@@ -1,0 +1,17 @@
+{
+  "action": "replay",
+  "case": 0,
+  "condition": "nominal",
+  "dynamic_source_loads": {
+    "_frozen_confirmatory_deployment": "/mnt/hdd/taufik_abobft_confirmatory_20261103/deployment.py"
+  },
+  "journal": null,
+  "manifest_sha256": "a651256c86aaca1de333ee47d3c9a7cbad80e7fe9920cd245069f9d35a6abd50",
+  "method": "coherent_sequential",
+  "native_performance_is_new_confirmatory_comparison": false,
+  "native_performance_remeasured": false,
+  "original_journal_assignment_verified": true,
+  "original_workspace_required": false,
+  "run": 2,
+  "valid": true
+}

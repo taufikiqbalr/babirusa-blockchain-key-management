@@ -1,0 +1,79 @@
+{
+  "additional_studies": {
+    "assignments": 1128,
+    "full_raw_review_repeated_after_relocation": false,
+    "independent_cases": {
+      "optimize_once": 96,
+      "search_limits": 24
+    },
+    "independent_table_checks_repeated_from_repository": 6674,
+    "new_archive_hydration": {
+      "git_ignored": true,
+      "hash_validated": true,
+      "job": 6,
+      "restored_journals": 2,
+      "study": "optimize_once"
+    },
+    "optimize_once_companion_replay_valid": true,
+    "original_paths_denied": true,
+    "selected_raw_metric_cells": 1164,
+    "selected_raw_metric_rows": 14,
+    "source_bytes_changed": false
+  },
+  "audit_guard_allowed_metadata_command": [
+    "uname",
+    "-p"
+  ],
+  "evidence": {
+    "adaptation_analysis.json": "bdc059eba57acab35df68619361c936badbfaf2b52d9cded996cfa63b8606807",
+    "adaptation_companion_replay.json": "d4b83fdc23aa4c5798468d8db8e102dc4eb633f23063cb822c6b78df70861d8d",
+    "adaptation_figures.json": "2777648e7a80100799c37b4d81a1333619ac4306e38ab2dac5626cf60ff3485d",
+    "adaptation_independent_tables.json": "c11abd70d58e3379f3c9482f93566bc7eafa7050ef413963cb5f4b04d74ca0c7",
+    "adaptation_metrics.json": "85a607d6ac2a43ac799f78e24a60f4889c2cf150c94a1d014ead3c9cff5d8101",
+    "control_analysis.json": "c70017b1d6be65cd29092993f79d48708be681b0bd74d737ec730d0f751cc8f6",
+    "control_metrics.json": "fc415b783e1adcd2b778d227482f65b9a33cfa52744070ea071ee43954184f4b",
+    "control_replay.json": "0f431b2c4ce9fd542ca03a16ae8a106291470560e66a49783c6196382d54ca39",
+    "cooperation_analysis.json": "6260cfd5a7a55ae43defb30556e68096f0a6efbc4dafdbc321da8faee1d0d3e8",
+    "figure_inputs.json": "a1ec9f7c746011208b0ba0fd6317bc49afe762b0e8d898c6cabb34e8644ef863",
+    "limits_analysis.json": "81ae79b3655caff776ec7d70413baa15cf5a05592367bea245b1c8fa23e1dd7a",
+    "limits_figures.json": "659407e3a48d05f3a3660927f1899ede6dd81ac86a56d44137dff734091ed0f5",
+    "limits_independent_tables.json": "afe9b16479bc687ee965f6e6ddc4d85aa57b88b02ccf03338fdb57e1888ff425",
+    "limits_metrics.json": "0b756a6368b1c3e688af55de82872570fe40a8733c31200a3f813a220bd93ea2",
+    "limits_replay.json": "989f36edc6fe6ed8ee40c633d8150a5a16ebcd3c85fdd5e954289e253be615bf",
+    "native_smoke/EXCLUSION.json": "1a127ccbf07d9b76717b1a590ce6e29f31875bacc8808d83022c6f955a298a65",
+    "native_smoke/journal.json.gz": "d928b8ffb1cf92876fc0ae842a0e0f526836500973fe8e4be3ef4b3bbfd12622",
+    "native_smoke/receipt.json": "6bac0d5be075df4cf6717e8006e85e3456f313832543b6f7480c8f2554362a25"
+  },
+  "excluded_native_smoke": "repository_checks/native_smoke/EXCLUSION.json",
+  "new_native_run_scope": "One excluded portability smoke; no scientific sample or contrast added.",
+  "new_native_runs": 1,
+  "original_workspace_reads_denied": true,
+  "public_push_or_upload": false,
+  "python": "3.12",
+  "raw_archive_hydration_test": {
+    "campaign": "review_controls",
+    "git_ignored": true,
+    "hash_validated": true,
+    "job": 13,
+    "new_journals_restored": 1
+  },
+  "raw_metric_example_cells": 384,
+  "raw_metric_example_rows": 8,
+  "reanalysed_cells": 16724,
+  "regenerated_figures": [
+    "Fig10_architecture_controls",
+    "FigS17_parameter_sensitivity",
+    "FigS18_native_timing_variation"
+  ],
+  "saved_clock_replay": {
+    "campaign": "review_controls",
+    "job": 1,
+    "valid": true
+  },
+  "scope": "Saved-result portability checks plus one explicitly excluded fresh native smoke; no new scientific performance comparison.",
+  "secret_pattern_scan_matches": 0,
+  "secret_scan_scope": "Common credential and private-key patterns in Git-candidate files; not a full security audit.",
+  "snapshot_files_verified": 3081,
+  "unit_tests_passed": 13,
+  "valid": true
+}

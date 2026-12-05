@@ -1,0 +1,36 @@
+# Large multi-hundred-MB raw event-log archives (exceed GitHub 100 MB file limit;
+# retained locally and available upon reasonable request)
+/data/raw/*.zip
+/release_assets/
+
+# Directory symlinks mirroring analysis/data/ (tracked directly under analysis/data/)
+/data/tables/cooperation_development
+/data/tables/cooperation_stress
+/data/tables/cooperation_validation
+/data/tables/historical_record_endpoints
+/data/tables/reconfiguration_validation
+/data/tables/review_controls
+/data/tables/review_sensitivity
+/data/tables/review_timing
+
+# Incomplete local directory stubs / legacy packaging wrapper / scratch check outputs
+/studies/
+/tests/
+/work/
+
+# Virtual environments & Python build artifacts
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+*.egg-info/
+**/*.egg-info/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+~$*
+*.tmp

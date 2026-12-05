@@ -1,0 +1,50 @@
+{
+  "asset_index_sha256": "6be33199b8251554eacc14c8cf709259c6f34a4ef186cf824ef39008459ceea4",
+  "complete_bundle_manifest_sha256": "ddcc5e73c3b9dacca28286cc8a5e4b5a5c86b02498dc8d19890e093e902d20d2",
+  "current_results": {
+    "babirusa_global_ms": 688.12,
+    "other_selector_advantage_established": false,
+    "primary_cases": 48,
+    "reduction_percent": 11.21,
+    "service_runs": 684,
+    "total_cases": 72,
+    "unchanged_initial_global_ms": 774.99
+  },
+  "earlier_results_qualified": true,
+  "extension_manifest_sha256": "a651256c86aaca1de333ee47d3c9a7cbad80e7fe9920cd245069f9d35a6abd50",
+  "extension_or_asset_manifests_modified": false,
+  "git_staging_or_upload_performed": false,
+  "new_scientific_experiments_executed": false,
+  "previous_metadata_retained": "provenance/editorial_history/Revision015_*",
+  "previous_repository_manifest_sha256": "cdcc7bba74541b45bd246e12f3ff3b14b1a65a9a10b8120b5a70305ea9552a83",
+  "prior_papers_changed": false,
+  "publication_artifacts": {
+    "Manuscript_Revision016.docx": {
+      "bytes": 4411549,
+      "path": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/Manuscript_Revision016.docx",
+      "sha256": "5c5ecc9e001c8a4bee11033453a0bb0b3e5188033ce54e0b7eb13f5c8fd9ad82"
+    },
+    "Manuscript_Revision016.pdf": {
+      "bytes": 3916448,
+      "path": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/Manuscript_Revision016.pdf",
+      "sha256": "330615e6f704fe15adb2b156b21f306529dceaf12bb18b36d7e2f6ec9ce8c8ee"
+    },
+    "Supplementary_Information_Revision016.docx": {
+      "bytes": 11098938,
+      "path": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/Supplementary_Information_Revision016.docx",
+      "sha256": "922d520033cdeddd15a56dd0483778b50a6125a60e1b6f2e1154f2e18d826f85"
+    },
+    "Supplementary_Information_Revision016.pdf": {
+      "bytes": 7887032,
+      "path": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/Supplementary_Information_Revision016.pdf",
+      "sha256": "3799ef085efb3eed27f47b08a5cfed04eedc9c03dbe07f2af6dcc96fe7659882"
+    }
+  },
+  "release_index": "provenance/integrated_revision016/RELEASE_INDEX.json",
+  "revision": "Revision016",
+  "scientific_method_revision": "Revision012",
+  "scientific_snapshot_files_verified": 3081,
+  "scientific_source_bytes_changed": false,
+  "snapshot_manifest_sha256": "8ad90abebca3dcb4fb74912d5f8656443094b10bbc547de993df9a5f5d3b9f40",
+  "valid": true
+}

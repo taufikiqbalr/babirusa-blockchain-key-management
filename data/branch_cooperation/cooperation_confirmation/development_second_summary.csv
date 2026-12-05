@@ -1,0 +1,171 @@
+method,label,metric,mean,n,ci_low,ci_high,phase
+early_narrow,Babirusa with early scheduled cooperation,mean_global_latency_ms,674.8730877487743,24,667.604011852316,682.296708361549,development
+early_narrow,Babirusa with early scheduled cooperation,mean_revocation_latency_ms,675.4973955645415,24,668.5950220194807,682.2763022100492,development
+early_narrow,Babirusa with early scheduled cooperation,p95_global_latency_ms,1130.634233390729,24,1100.8028488487453,1160.5803715393065,development
+early_narrow,Babirusa with early scheduled cooperation,p95_revocation_latency_ms,1130.538444333354,24,1100.6490898293666,1160.4738440290196,development
+early_narrow,Babirusa with early scheduled cooperation,completion_fraction,1.0,24,1.0,1.0,development
+early_narrow,Babirusa with early scheduled cooperation,elapsed_selection_ms,304.20372499028844,24,271.11562851965425,337.10841900308924,development
+early_narrow,Babirusa with early scheduled cooperation,cpu_selection_ms,304.18371333331856,24,271.34439399373184,337.19091501873265,development
+early_narrow,Babirusa with early scheduled cooperation,drain_ms,113.42765465463405,24,47.66568886684877,179.1896204424193,development
+early_narrow,Babirusa with early scheduled cooperation,handover_ms,151.14654944726877,24,129.16241921100553,173.28724379743576,development
+early_narrow,Babirusa with early scheduled cooperation,installed_changes,1.25,24,1.125,1.375,development
+early_narrow,Babirusa with early scheduled cooperation,application_payload_bytes,43803212.916666664,24,43472197.56041667,44137510.735416666,development
+early_narrow,Babirusa with early scheduled cooperation,mean_local_latency_ms,92.1233071101272,24,89.15967799091771,95.17130553981241,development
+early_narrow,Babirusa with early scheduled cooperation,mean_regional_latency_ms,305.9107504939393,24,300.4236722623004,311.35271861463576,development
+early_narrow,Babirusa with early scheduled cooperation,final_local_chains,3.5833333333333335,24,3.25,3.9166666666666674,development
+early_narrow,Babirusa with early scheduled cooperation,final_regional_chains,1.7916666666666667,24,1.625,1.9583333333333335,development
+early_narrow,Babirusa with early scheduled cooperation,final_max_site_share,0.4817708333333333,24,0.4348958333333333,0.5286458333333333,development
+early_narrow,Babirusa with early scheduled cooperation,final_max_record_share,0.4868688734318776,24,0.4413071465377163,0.5325080819923718,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,mean_global_latency_ms,670.0706328965629,24,659.883732627302,680.4780677645542,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,mean_revocation_latency_ms,670.4862428782969,24,660.0885155193895,680.6568888423402,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,p95_global_latency_ms,1126.6503428859924,24,1090.3808486496205,1162.7292335080042,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,p95_revocation_latency_ms,1128.6372961072473,24,1090.6057103907433,1167.0652199429655,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,completion_fraction,1.0,24,1.0,1.0,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,elapsed_selection_ms,283.40522055824596,24,262.2199701358875,304.47625237256284,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,cpu_selection_ms,283.3761979583307,24,262.1494444645823,304.45134200000126,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,drain_ms,201.11001060610556,24,99.12674807018334,303.0932731420278,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,handover_ms,184.49526828975715,24,138.72059754820165,230.1115361717383,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,installed_changes,1.3333333333333333,24,1.25,1.4166666666666665,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,application_payload_bytes,43798106.25,24,43469575.46666667,44129229.63541667,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,mean_local_latency_ms,93.73441236233846,24,89.48924791723874,97.99722231572761,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,mean_regional_latency_ms,305.5228652384818,24,298.6920479917028,312.21244221730086,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,final_local_chains,3.5,24,3.2500000000000004,3.7500000000000004,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,final_regional_chains,1.7083333333333333,24,1.625,1.7916666666666667,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,final_max_site_share,0.5260416666666666,24,0.4895833333333333,0.5625,development
+branch_narrow,Babirusa with early and scheduled branch cooperation,final_max_record_share,0.5281256664083603,24,0.49214060420373135,0.5639681106610941,development
+legacy_babirusa,Original Babirusa framework,mean_global_latency_ms,677.3465677132884,24,664.331749168362,690.4958252729265,development
+legacy_babirusa,Original Babirusa framework,mean_revocation_latency_ms,677.4567504711985,24,664.170578195768,690.8805568377239,development
+legacy_babirusa,Original Babirusa framework,p95_global_latency_ms,1124.8667139218142,24,1094.4134611561005,1156.103716851328,development
+legacy_babirusa,Original Babirusa framework,p95_revocation_latency_ms,1127.6417419376085,24,1094.1287529679478,1161.117793066034,development
+legacy_babirusa,Original Babirusa framework,completion_fraction,1.0,24,1.0,1.0,development
+legacy_babirusa,Original Babirusa framework,elapsed_selection_ms,325.10278819004697,24,307.19071661730607,343.23080065747104,development
+legacy_babirusa,Original Babirusa framework,cpu_selection_ms,325.0637036250007,24,307.0605185375028,343.1729160958277,development
+legacy_babirusa,Original Babirusa framework,drain_ms,101.34753660428441,24,56.747441981675365,145.94763122689346,development
+legacy_babirusa,Original Babirusa framework,handover_ms,159.38644022652772,24,142.18363426345354,176.76120806297828,development
+legacy_babirusa,Original Babirusa framework,installed_changes,1.4166666666666667,24,1.3333333333333335,1.5000000000000002,development
+legacy_babirusa,Original Babirusa framework,application_payload_bytes,43803652.916666664,24,43482644.90625001,44125796.13333334,development
+legacy_babirusa,Original Babirusa framework,mean_local_latency_ms,96.43470220407046,24,92.51107178057029,100.31475989270179,development
+legacy_babirusa,Original Babirusa framework,mean_regional_latency_ms,313.1372917417649,24,304.60842848200275,321.7089109417752,development
+legacy_babirusa,Original Babirusa framework,final_local_chains,3.75,24,3.166666666666667,4.333333333333333,development
+legacy_babirusa,Original Babirusa framework,final_regional_chains,1.7916666666666667,24,1.75,1.8333333333333335,development
+legacy_babirusa,Original Babirusa framework,final_max_site_share,0.4765625,24,0.4010416666666667,0.5520833333333334,development
+legacy_babirusa,Original Babirusa framework,final_max_record_share,0.4805413672274687,24,0.40487463624331566,0.5565668897489257,development
+matched_local,Original matched local search,mean_global_latency_ms,685.9279630574084,24,675.831885193744,696.2738513326177,development
+matched_local,Original matched local search,mean_revocation_latency_ms,685.3910292991192,24,675.0815822052674,695.7005600217153,development
+matched_local,Original matched local search,p95_global_latency_ms,1137.2238386361535,24,1115.5724868784907,1159.1645593798562,development
+matched_local,Original matched local search,p95_revocation_latency_ms,1141.6785485277817,24,1116.8385633086616,1166.7631774206704,development
+matched_local,Original matched local search,completion_fraction,1.0,24,1.0,1.0,development
+matched_local,Original matched local search,elapsed_selection_ms,298.4904243151347,24,281.6133623103301,315.47508324186003,development
+matched_local,Original matched local search,cpu_selection_ms,298.46523337501304,24,281.54279098542645,315.28421032918243,development
+matched_local,Original matched local search,drain_ms,135.64263890334618,24,76.08291992208547,194.46176449041204,development
+matched_local,Original matched local search,handover_ms,208.68177756965915,24,155.11825133003663,263.196302440859,development
+matched_local,Original matched local search,installed_changes,1.4583333333333333,24,1.3750000000000002,1.541666666666667,development
+matched_local,Original matched local search,application_payload_bytes,43805386.25,24,43462765.824999996,44148859.356249996,development
+matched_local,Original matched local search,mean_local_latency_ms,99.02770326330183,24,95.78044694845694,102.24463066757632,development
+matched_local,Original matched local search,mean_regional_latency_ms,318.7441706585856,24,311.9310401738365,325.53484119595396,development
+matched_local,Original matched local search,final_local_chains,3.8333333333333335,24,3.3333333333333335,4.333333333333333,development
+matched_local,Original matched local search,final_regional_chains,1.7916666666666667,24,1.7083333333333333,1.8750000000000002,development
+matched_local,Original matched local search,final_max_site_share,0.4296875,24,0.359375,0.5,development
+matched_local,Original matched local search,final_max_record_share,0.43509704986084147,24,0.36951456468902455,0.500608714401881,development
+branch_local_control,Matched two-step local continuation,mean_global_latency_ms,671.8881575105529,24,664.2752269956261,679.6528786755933,development
+branch_local_control,Matched two-step local continuation,mean_revocation_latency_ms,672.3330089382347,24,665.0363002349154,679.5229019122262,development
+branch_local_control,Matched two-step local continuation,p95_global_latency_ms,1120.3629523510492,24,1096.1646526435431,1144.761354019305,development
+branch_local_control,Matched two-step local continuation,p95_revocation_latency_ms,1121.784684231406,24,1096.8035007209323,1146.902213833412,development
+branch_local_control,Matched two-step local continuation,completion_fraction,1.0,24,1.0,1.0,development
+branch_local_control,Matched two-step local continuation,elapsed_selection_ms,307.4519845843315,24,280.4737682883938,334.33645680199066,development
+branch_local_control,Matched two-step local continuation,cpu_selection_ms,307.4321078333217,24,280.153129058324,334.45963066873685,development
+branch_local_control,Matched two-step local continuation,drain_ms,120.95794508408403,24,55.77556169409589,186.1403284740722,development
+branch_local_control,Matched two-step local continuation,handover_ms,150.24903389360966,24,122.6994755595828,177.7956977986545,development
+branch_local_control,Matched two-step local continuation,installed_changes,1.25,24,1.125,1.375,development
+branch_local_control,Matched two-step local continuation,application_payload_bytes,43807092.916666664,24,43471937.010416664,44142735.9375,development
+branch_local_control,Matched two-step local continuation,mean_local_latency_ms,94.27728866346985,24,91.90092298968041,96.67670841012571,development
+branch_local_control,Matched two-step local continuation,mean_regional_latency_ms,309.6201011510604,24,304.51785522568866,314.76671994594574,development
+branch_local_control,Matched two-step local continuation,final_local_chains,3.6666666666666665,24,3.3333333333333335,4.0,development
+branch_local_control,Matched two-step local continuation,final_regional_chains,1.8333333333333333,24,1.7083333333333333,1.9583333333333337,development
+branch_local_control,Matched two-step local continuation,final_max_site_share,0.46875,24,0.42708333333333326,0.5104166666666667,development
+branch_local_control,Matched two-step local continuation,final_max_record_share,0.4737511124301777,24,0.43001583450357883,0.5174248329631543,development
+greedy,Greedy selection,mean_global_latency_ms,688.2713099963574,24,677.4140145960639,699.0642678127715,development
+greedy,Greedy selection,mean_revocation_latency_ms,689.3854362952949,24,678.8080228036678,700.0542155773293,development
+greedy,Greedy selection,p95_global_latency_ms,1197.4644403632756,24,1159.4451612372322,1234.6188080385539,development
+greedy,Greedy selection,p95_revocation_latency_ms,1196.6030014076853,24,1159.7753203044954,1233.6774812765086,development
+greedy,Greedy selection,completion_fraction,1.0,24,1.0,1.0,development
+greedy,Greedy selection,elapsed_selection_ms,278.586913138628,24,259.1860583424568,298.45724488794804,development
+greedy,Greedy selection,cpu_selection_ms,278.562309166643,24,258.84523632288716,297.97678549789515,development
+greedy,Greedy selection,drain_ms,287.21478669612185,24,132.2492198048626,442.1803535873811,development
+greedy,Greedy selection,handover_ms,155.1078474851301,24,127.30214662623091,182.59905169786086,development
+greedy,Greedy selection,installed_changes,1.5416666666666667,24,1.375,1.7083333333333333,development
+greedy,Greedy selection,application_payload_bytes,43824959.583333336,24,43487337.49999999,44162748.4875,development
+greedy,Greedy selection,mean_local_latency_ms,96.5473554723474,24,92.10933825804624,100.89408543967397,development
+greedy,Greedy selection,mean_regional_latency_ms,315.0010020174405,24,307.26395220163124,322.64986529378865,development
+greedy,Greedy selection,final_local_chains,4.083333333333333,24,3.916666666666667,4.250000000000001,development
+greedy,Greedy selection,final_regional_chains,2.1666666666666665,24,2.041666666666667,2.291666666666667,development
+greedy,Greedy selection,final_max_site_share,0.5390625,24,0.4895833333333332,0.5885416666666666,development
+greedy,Greedy selection,final_max_record_share,0.5450117289431835,24,0.49529726713579847,0.5951502113574731,development
+memetic_ga,Guided memetic GA,mean_global_latency_ms,686.4993203907098,24,675.6849346093949,697.3091484593896,development
+memetic_ga,Guided memetic GA,mean_revocation_latency_ms,686.1859157633663,24,675.7544850937405,696.6882823130396,development
+memetic_ga,Guided memetic GA,p95_global_latency_ms,1163.6763731003966,24,1139.1540373740872,1188.2617438394384,development
+memetic_ga,Guided memetic GA,p95_revocation_latency_ms,1160.0551971933173,24,1135.2280825891546,1185.2195897912607,development
+memetic_ga,Guided memetic GA,completion_fraction,1.0,24,1.0,1.0,development
+memetic_ga,Guided memetic GA,elapsed_selection_ms,309.4744104743004,24,288.5494344150027,330.2406022210916,development
+memetic_ga,Guided memetic GA,cpu_selection_ms,309.4448759166776,24,288.56114981668406,330.09404867500336,development
+memetic_ga,Guided memetic GA,drain_ms,158.43208133962335,24,65.7544282089503,251.36736527118939,development
+memetic_ga,Guided memetic GA,handover_ms,187.19132171765048,24,146.16712147672104,228.48183443609904,development
+memetic_ga,Guided memetic GA,installed_changes,1.4166666666666667,24,1.2916666666666665,1.5416666666666665,development
+memetic_ga,Guided memetic GA,application_payload_bytes,43794812.916666664,24,43461648.65833333,44127933.85208333,development
+memetic_ga,Guided memetic GA,mean_local_latency_ms,99.54494080453587,24,95.21619452012916,103.86837672547514,development
+memetic_ga,Guided memetic GA,mean_regional_latency_ms,321.28406450352594,24,312.60966332472094,329.74307866041914,development
+memetic_ga,Guided memetic GA,final_local_chains,3.5833333333333335,24,3.25,3.9166666666666674,development
+memetic_ga,Guided memetic GA,final_regional_chains,1.7916666666666667,24,1.6666666666666667,1.916666666666667,development
+memetic_ga,Guided memetic GA,final_max_site_share,0.546875,24,0.5026041666666666,0.5911458333333333,development
+memetic_ga,Guided memetic GA,final_max_record_share,0.5481115013383473,24,0.5052265770315705,0.5906750171294244,development
+ga,Genetic algorithm,mean_global_latency_ms,698.5132927580538,24,687.6283782907884,709.4442602162869,development
+ga,Genetic algorithm,mean_revocation_latency_ms,698.7469683090479,24,688.6342518517173,708.9924542398563,development
+ga,Genetic algorithm,p95_global_latency_ms,1213.4343548120698,24,1166.5696470348764,1259.992929034553,development
+ga,Genetic algorithm,p95_revocation_latency_ms,1210.1768595330716,24,1166.9490780393342,1253.462556277242,development
+ga,Genetic algorithm,completion_fraction,1.0,24,1.0,1.0,development
+ga,Genetic algorithm,elapsed_selection_ms,305.43290115396184,24,286.97540159871187,323.5364319731792,development
+ga,Genetic algorithm,cpu_selection_ms,305.4072345416677,24,287.08556824791805,323.341100797915,development
+ga,Genetic algorithm,drain_ms,230.05052769170092,24,80.01378467044637,379.70092655734544,development
+ga,Genetic algorithm,handover_ms,140.17088271272277,24,105.8826498663782,173.62953161298626,development
+ga,Genetic algorithm,installed_changes,1.4166666666666667,24,1.25,1.5833333333333335,development
+ga,Genetic algorithm,application_payload_bytes,43815026.25,24,43477780.318749994,44152236.389583334,development
+ga,Genetic algorithm,mean_local_latency_ms,100.68989193944708,24,95.18497393561563,106.21790796022066,development
+ga,Genetic algorithm,mean_regional_latency_ms,324.9222886510023,24,317.30721624751516,332.5902199860888,development
+ga,Genetic algorithm,final_local_chains,3.9166666666666665,24,3.7500000000000004,4.083333333333334,development
+ga,Genetic algorithm,final_regional_chains,2.1666666666666665,24,2.041666666666667,2.291666666666667,development
+ga,Genetic algorithm,final_max_site_share,0.4635416666666667,24,0.4244791666666667,0.5026041666666666,development
+ga,Genetic algorithm,final_max_record_share,0.4674466168565236,24,0.42840438546901927,0.5058453597382755,development
+pso,Particle swarm optimization,mean_global_latency_ms,700.1482823541714,24,690.1731167593609,710.1401159687683,development
+pso,Particle swarm optimization,mean_revocation_latency_ms,700.9115729874981,24,690.6623273304302,711.3327548554024,development
+pso,Particle swarm optimization,p95_global_latency_ms,1198.743194188897,24,1162.4935994522807,1233.7501596054428,development
+pso,Particle swarm optimization,p95_revocation_latency_ms,1198.5558730380421,24,1161.1204540049525,1236.0053113337824,development
+pso,Particle swarm optimization,completion_fraction,1.0,24,1.0,1.0,development
+pso,Particle swarm optimization,elapsed_selection_ms,340.6950187285741,24,315.7186399012803,365.1505384837587,development
+pso,Particle swarm optimization,cpu_selection_ms,340.6715150833232,24,316.23684341872865,365.1560141270834,development
+pso,Particle swarm optimization,drain_ms,151.8659525744268,24,68.4350145245553,234.7468280426304,development
+pso,Particle swarm optimization,handover_ms,197.1379923092778,24,160.15966998425213,234.05615692237734,development
+pso,Particle swarm optimization,installed_changes,1.5,24,1.3333333333333333,1.6666666666666667,development
+pso,Particle swarm optimization,application_payload_bytes,43809346.25,24,43470408.80416667,44149200.29166667,development
+pso,Particle swarm optimization,mean_local_latency_ms,95.20649830299112,24,92.20092335597381,98.2117757623132,development
+pso,Particle swarm optimization,mean_regional_latency_ms,318.25911382268697,24,313.2902641302884,323.2711344110462,development
+pso,Particle swarm optimization,final_local_chains,3.6666666666666665,24,3.333333333333334,4.0,development
+pso,Particle swarm optimization,final_regional_chains,1.875,24,1.7083333333333335,2.041666666666667,development
+pso,Particle swarm optimization,final_max_site_share,0.5078125,24,0.4453125,0.5677083333333334,development
+pso,Particle swarm optimization,final_max_record_share,0.5099131603684861,24,0.4494418635396247,0.569568766686013,development
+gwo,Grey wolf optimization,mean_global_latency_ms,705.4929792395777,24,699.2905445833791,711.604165998347,development
+gwo,Grey wolf optimization,mean_revocation_latency_ms,706.3983807369455,24,700.4929874750951,712.3566394708635,development
+gwo,Grey wolf optimization,p95_global_latency_ms,1222.6861933067623,24,1191.0509703339378,1253.8922071201587,development
+gwo,Grey wolf optimization,p95_revocation_latency_ms,1226.2888229820599,24,1195.74685295172,1257.2607194484603,development
+gwo,Grey wolf optimization,completion_fraction,1.0,24,1.0,1.0,development
+gwo,Grey wolf optimization,elapsed_selection_ms,350.9999386072159,24,322.9963119064769,378.0528077284495,development
+gwo,Grey wolf optimization,cpu_selection_ms,350.97644799999625,24,323.7155814854125,378.14163195832685,development
+gwo,Grey wolf optimization,drain_ms,177.51243984955218,24,101.55974501579232,251.9117150563162,development
+gwo,Grey wolf optimization,handover_ms,202.07048712075323,24,153.63289337817673,251.56011838647527,development
+gwo,Grey wolf optimization,installed_changes,1.5,24,1.3333333333333335,1.6666666666666667,development
+gwo,Grey wolf optimization,application_payload_bytes,43812559.583333336,24,43475377.96249999,44149470.414583325,development
+gwo,Grey wolf optimization,mean_local_latency_ms,102.99732184844542,24,98.93302553767974,107.10787962258328,development
+gwo,Grey wolf optimization,mean_regional_latency_ms,333.5928893792015,24,326.7265971737436,340.55344964035334,development
+gwo,Grey wolf optimization,final_local_chains,3.9166666666666665,24,3.7500000000000004,4.083333333333334,development
+gwo,Grey wolf optimization,final_regional_chains,2.0833333333333335,24,2.0,2.166666666666667,development
+gwo,Grey wolf optimization,final_max_site_share,0.46875,24,0.4296875,0.5078125,development
+gwo,Grey wolf optimization,final_max_record_share,0.4705869114307957,24,0.4327962678680008,0.5085942576123551,development

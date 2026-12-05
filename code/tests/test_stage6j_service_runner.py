@@ -1,0 +1,177 @@
+"""Common runtime, fair frozen assignments and native failures retained as failures."""
+import importlib.util,json,random,hashlib
+from pathlib import Path
+from types import SimpleNamespace
+import pytest
+
+
+@pytest.fixture
+def wrapper(monkeypatch):
+    path=Path(__file__).resolve().parents[1]/'scripts/run_stage6j_service.py'
+    monkeypatch.syspath_prepend(str(path.parent));monkeypatch.setenv('PYTHONFAULTHANDLER','1')
+    spec=importlib.util.spec_from_file_location('stage6j_runner_contract',path)
+    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module
+
+
+def log_events(native=False):
+    base=dict(schema='stage6h/native-supervision/v1',wall_ms=1000.,supervisor_pid=10,generation=0)
+    result=[dict(base,kind='child_start',child_pid=11,faulthandler_enabled=True)]
+    result.append(dict(base,kind='child_exit',child_pid=11,returncode=-11 if native else 0,
+        native_exit=native,native_signal=11 if native else None,unexpected_native_exit=native,
+        intentional_stop_requested=not native,expected_shutdown=not native,forced_kill=False))
+    if native:
+        result.extend([dict(base,kind='restart_scheduled',native_signal=11),
+            dict(base,kind='child_start',generation=1,child_pid=12,faulthandler_enabled=True),
+            dict(base,kind='child_exit',generation=1,child_pid=12,returncode=0,native_exit=False,
+                native_signal=None,unexpected_native_exit=False,intentional_stop_requested=True,
+                expected_shutdown=True,forced_kill=False)])
+    result.append(dict(base,kind='supervisor_exit',returncode=0))
+    return result
+
+
+def write_log(directory,node,native=False,argv_hash=None):
+    p=directory/node.replace('/','_')/'native_supervision.jsonl';p.parent.mkdir(parents=True,exist_ok=True)
+    events=log_events(native)
+    for e in events:
+        if e['kind']=='child_start':e['argv_sha256']=argv_hash
+    p.write_text(''.join(json.dumps(e)+'\n' for e in events));return p
+
+
+def test_three_fresh_blocks_have_identical_work_and_common_containment(wrapper):
+    plan=wrapper.make_plan();assert plan==wrapper.make_plan()
+    assert plan['reference_policy']=='copy_legacy' and plan['primary_alternative']=='receive_paged'
+    assert plan['run_count']==len(plan['runs'])==9 and not plan['optimizer_executed']
+    assert plan['same_runtime_for_all_arms']
+    assert plan['comparisons']==[dict(r) for r in wrapper.COMPARISONS]
+    assert json.loads(json.dumps(plan))==plan
+    assert {(r['reference'],r['alternative']) for r in plan['comparisons']}=={('copy_legacy','receive_only'),('receive_only','receive_paged'),('copy_legacy','receive_paged')}
+    assert sum(r['primary'] for r in plan['comparisons'])==1
+    for seed in (2026131001,2026131002,2026131003):
+        block=[r for r in plan['runs'] if r['seed']==seed];order=list(wrapper.POLICIES)
+        random.Random(seed+601).shuffle(order);assert [r['arm'] for r in block]==order
+        for r in block:
+            assert r['committee_action']=='retain' and r['compact_receipts'] is True
+            assert r['mechanism_settings']==dict(arm_idle_pending_timeout=True,active_voting_only=False)
+            assert r['pipeline_settings']==wrapper.COMMON_PIPELINE
+            assert r['atomic_settings']==wrapper.COMMON_ATOMIC
+            assert r['history_settings']==wrapper.POLICIES[r['arm']]
+            assert all(type(v) is bool for v in r['history_settings'].values())
+            assert type(r['atomic_settings']['atomic_proof_import']) is bool
+            assert all(type(v) is bool for v in r['pipeline_settings'].values())
+            assert r['native_settings']==dict(native_restart_limit=1)
+            assert r['offered_window_ms']+r['drain_ms']==25000 and r['deadline_ms']==8000
+            assert len(r['issues'])==12 and sum(x['cohort']=='postdecision' for x in r['issues'])==9
+            assert all(x['offset_ms']+8000<=25000 for x in r['issues'])
+    source=plan['source_manifests']
+    for n in ('pilot_v2.py','telemetry_v2.py','finality_v2.py'):
+        k='src/abobft/stage6/'+n;assert source['baseline'][k]==source['revised'][k]
+
+
+def test_configuration_injection_is_exact_and_preserves_unrelated_fields(tmp_path,wrapper):
+    item=wrapper.make_plan()['runs'][0];chains=('local-0','regional-0','global-0')
+    for c in chains:(tmp_path/(c+'.config.json')).write_text(json.dumps(dict(stage3={'untouched':12},registry={'kept':True})))
+    receipts=wrapper.apply_policy_configs(SimpleNamespace(chains=chains,directory=tmp_path),item)
+    for c,r in zip(chains,receipts):
+        p=tmp_path/(c+'.config.json');a=json.loads(p.read_text())
+        assert a['stage3']['untouched']==12 and a['registry']=={'kept':True}
+        assert a['stage6f']==wrapper.COMMON_MECHANISMS and a['stage6g']=={'compact_receipts':True}
+        assert a['stage6h']==dict(**item['pipeline_settings'],native_restart_limit=1)
+        assert a['stage6i']==item['atomic_settings']
+        assert a['stage6j']==item['history_settings'] and r['stage6j_settings']==a['stage6j']
+        assert r['sha256']==wrapper.common.file_hash(p) and r['stage6h_settings']==a['stage6h'] and r['stage6i_settings']==a['stage6i']
+
+
+@pytest.mark.parametrize('mutation',['unknown_policy','false_idle','active_routing','int_pipeline','wrong_pipeline',
+    'wrong_atomic','int_atomic','wrong_history','int_history','missing_history','extra_history','false_compact','int_compact','two_restarts','bool_restarts','wrong_relay','wrong_arm','switch'])
+def test_invalid_policy_never_writes_a_config(tmp_path,wrapper,mutation):
+    item=next(r for r in wrapper.make_plan()['runs'] if r['arm']=='copy_legacy')
+    p=tmp_path/'local-0.config.json';original='{"untouched":true}\n';p.write_text(original)
+    if mutation=='unknown_policy':item['service_policy']='missing'
+    elif mutation=='false_idle':item['mechanism_settings']['arm_idle_pending_timeout']=False
+    elif mutation=='active_routing':item['mechanism_settings']['active_voting_only']=True
+    elif mutation=='int_pipeline':item['pipeline_settings']['pipelined_exports']=0
+    elif mutation=='wrong_pipeline':item['pipeline_settings']['pipeline_scheduler']=False
+    elif mutation=='wrong_atomic':item['atomic_settings']['atomic_proof_import']=True
+    elif mutation=='int_atomic':item['atomic_settings']['atomic_proof_import']=0
+    elif mutation=='wrong_history':item['history_settings']['paged_evidence']=True
+    elif mutation=='int_history':item['history_settings']['scoped_receive']=0
+    elif mutation=='missing_history':del item['history_settings']['scoped_receive']
+    elif mutation=='extra_history':item['history_settings']['extra']=False
+    elif mutation=='false_compact':item['compact_receipts']=False
+    elif mutation=='int_compact':item['compact_receipts']=1
+    elif mutation=='two_restarts':item['native_settings']['native_restart_limit']=2
+    elif mutation=='bool_restarts':item['native_settings']['native_restart_limit']=True
+    elif mutation=='wrong_relay':item['relay_settings']['relay_initial_full_proof']=True
+    elif mutation=='wrong_arm':item['arm']='receive_paged'
+    else:item['committee_action']='switch'
+    with pytest.raises(ValueError):wrapper.apply_policy_configs(SimpleNamespace(chains=('local-0',),directory=tmp_path),item)
+    assert p.read_text()==original
+
+
+def test_worker_command_binds_fault_tracing_and_single_thread_execution(tmp_path,wrapper):
+    command,env=wrapper.worker_command(tmp_path,tmp_path/'item.json',tmp_path/'active')
+    assert '--worker' in command and env['PYTHONFAULTHANDLER']=='1'
+    assert env['OPENBLAS_NUM_THREADS']==env['OMP_NUM_THREADS']==env['PYTHONDONTWRITEBYTECODE']=='1'
+    assert env['PYTHONPATH']==str(tmp_path/'src')
+
+
+@pytest.mark.parametrize('policy',['copy_legacy','receive_only','receive_paged'])
+def test_actual_worker_builds_all_commands_without_starting_any_process(tmp_path,wrapper,monkeypatch,policy):
+    from abobft.stage6j import observer
+    item=next(r for r in wrapper.make_plan()['runs'] if r['arm']==policy);ip=tmp_path/'item.json';ip.write_text(json.dumps(item));active=tmp_path/'active'
+    async def fixture(directory,actual,*,deployment_class):
+        d=observer.diagnostic_deployment(deployment_class,actual)(directory,seed=actual['seed'],trace_id=actual['trace_id'])
+        assert not d.processes
+        for node,argv in d.commands.items():write_log(Path(directory),node,argv_hash=hashlib.sha256(json.dumps(argv+['--worker'],separators=(',',':')).encode()).hexdigest())
+        return dict(completed=True,all_processes_stopped=True,runtime_errors=[],metrics=None)
+    monkeypatch.setattr(observer,'run_diagnostic_case',fixture);wrapper.worker(wrapper.common.ROOT,ip,active)
+    r=json.loads((active/'worker_receipt.json').read_text())
+    assert r['completed'] and r['native_exit_audit']['comparison_acceptable']
+    assert r['native_exit_audit']['recorded_journals']==24 and len(r['node_commands'])==24
+    assert r['fault_handler_environment']=='1' and r['pipeline_settings']==item['pipeline_settings']
+    assert r['atomic_settings']==item['atomic_settings'] and r['history_settings']==item['history_settings']
+    assert all(c[1:3]==['-m','abobft.stage6j.node'] for c in r['node_commands'].values())
+    assert (active/'pilot_case_before_native_audit.json').exists()
+
+
+def test_recovered_native_exit_still_fails_case_and_preserves_original_pilot(tmp_path,wrapper):
+    write_log(tmp_path,'regional-0/v00',native=True)
+    audit=wrapper.audit_native_exits(tmp_path,['regional-0/v00'])
+    assert audit['complete'] and not audit['comparison_acceptable'] and audit['unexpected_native_exit_count']==1
+    assert audit['journals'][0]['events'][-1]['returncode']==0
+    original=dict(completed=True,metrics={'observed':3},runtime_errors=[],all_processes_stopped=True)
+    (tmp_path/'case.json').write_text(json.dumps(original))
+    case,preserved=wrapper.classify_native_case(tmp_path,original,audit)
+    assert not case['completed'] and case['metrics'] is None
+    assert case['runtime_errors'][0]['type']=='UnexpectedNativeWorkerExit'
+    assert json.loads((tmp_path/'pilot_case_before_native_audit.json').read_text())==original
+    assert original['completed'] and not original['runtime_errors']
+    assert preserved['sha256']==wrapper.common.file_hash(tmp_path/'pilot_case_before_native_audit.json')
+
+
+@pytest.mark.parametrize('damage',['missing','malformed_json','missing_exit','no_fault_tracing'])
+def test_unknown_native_lifetimes_fail_closed_without_claiming_zero_exits(tmp_path,wrapper,damage):
+    if damage!='missing':
+        p=write_log(tmp_path,'local-0/v00')
+        if damage=='malformed_json':p.write_text('{bad}\n')
+        elif damage=='missing_exit':p.write_text(json.dumps(log_events()[0])+'\n')
+        else:
+            rows=log_events();rows[0]['faulthandler_enabled']=False;p.write_text(''.join(json.dumps(r)+'\n' for r in rows))
+    audit=wrapper.audit_native_exits(tmp_path,['local-0/v00'])
+    assert not audit['complete'] and not audit['comparison_acceptable'] and audit['errors']
+    assert audit['recorded_journals']==0
+
+
+def test_native_generation_command_hash_binds_the_exact_stage6j_worker_module(tmp_path,wrapper):
+    node='local-0/v00'
+    argv=['python','-m','abobft.stage6j.node','--config','config.json','--node-id',node,'--private-key','key.hex','--db','replica.sqlite']
+    expected=hashlib.sha256(json.dumps(argv+['--worker'],separators=(',',':')).encode()).hexdigest()
+    path=write_log(tmp_path,node,argv_hash=expected)
+    audit=wrapper.audit_native_exits(tmp_path,{node:argv})
+    assert audit['comparison_acceptable'] and audit['journals'][0]['expected_child_argv_sha256']==expected
+    events=[json.loads(s) for s in path.read_text().splitlines()]
+    events[0]['argv_sha256']=hashlib.sha256(json.dumps([*argv[:2],'abobft.stage6i.node',*argv[3:],'--worker'],separators=(',',':')).encode()).hexdigest()
+    path.write_text(''.join(json.dumps(e)+'\n' for e in events))
+    bad=wrapper.audit_native_exits(tmp_path,{node:argv})
+    assert not bad['complete'] and not bad['comparison_acceptable']
+    assert 'command differs' in bad['errors'][0]['error']

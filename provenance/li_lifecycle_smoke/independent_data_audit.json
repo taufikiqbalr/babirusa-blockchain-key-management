@@ -1,0 +1,835 @@
+{
+  "schema": "li-lifecycle-independent-data-audit/v1",
+  "status": "PASS",
+  "audited_at_utc": "2026-11-30T23:07:57.852661+00:00",
+  "primary_run": "validation002",
+  "runs": [
+    {
+      "run": "validation001",
+      "status": "PASS",
+      "recorded_source_sha256": {
+        "src/li_lifecycle/__init__.py": "aef40ac67c27ba8e309da55d2b23be8f3a3309a6075e990f5358ad729d18f992",
+        "src/li_lifecycle/core.py": "b1663f0cc263a25665c84854c3d0b17df2bfc98ab5899fd5d0701ac04fb1e7c7",
+        "src/li_lifecycle/possession.py": "bb286c1af2473ede8bdc8fb2c8aec158313fd9b3a6e29ce2d692f3f57bb0f4a9",
+        "experiments/run_validation.py": "ae6fa459b37d0fbd471d79995c33a6261accf4a3bfb884b2f2e7c72d7a523388",
+        "experiments/plan.json": "eaee4ab05ca341a82d6a96e2409cf26126d566330795acc8254750fecc0aa49b"
+      },
+      "archived_source_sha256_verified": {
+        "src/li_lifecycle/__init__.py": "aef40ac67c27ba8e309da55d2b23be8f3a3309a6075e990f5358ad729d18f992",
+        "src/li_lifecycle/core.py": "b1663f0cc263a25665c84854c3d0b17df2bfc98ab5899fd5d0701ac04fb1e7c7",
+        "src/li_lifecycle/possession.py": "bb286c1af2473ede8bdc8fb2c8aec158313fd9b3a6e29ce2d692f3f57bb0f4a9",
+        "experiments/run_validation.py": "ae6fa459b37d0fbd471d79995c33a6261accf4a3bfb884b2f2e7c72d7a523388",
+        "experiments/plan.json": "eaee4ab05ca341a82d6a96e2409cf26126d566330795acc8254750fecc0aa49b"
+      },
+      "current_source_differences": {
+        "experiments/run_validation.py": {
+          "recorded": "ae6fa459b37d0fbd471d79995c33a6261accf4a3bfb884b2f2e7c72d7a523388",
+          "current": "a9a2b99194c1c1bf0d4aa288cb97ff11e6cc311e3f37c63625132de662f6bf0a"
+        },
+        "experiments/plan.json": {
+          "recorded": "eaee4ab05ca341a82d6a96e2409cf26126d566330795acc8254750fecc0aa49b",
+          "current": "0cca128f927270a3e7dce7373d9fc109f090c02b8fd78c5061da0f99f9a11f9b"
+        }
+      },
+      "data_sha256": {
+        "public_records.jsonl": "2f2b1dbedd79a7ca9bb54929e39c30ad3b6d2d323cad9816f7dc3bb7fc3522be",
+        "functional_cases.csv": "9d1df76d29ff6939eaa77e67b6a5d4f187c02683faf4f7792dd15a44d40f1f52",
+        "timing_raw.csv": "3e63c642551df6249b51cf49ebde75272d66395d029e45e55e93b6cf4cbc79bd",
+        "record_sizes.csv": "9a054f905dc80121513d7f3aaeda2aa7d7d3911c3b628713b9b9ea10b3abcd59",
+        "summary.json": "ab9b1c375a6f69737bf7980500cb7c238fe1ddf15fb41a4e5e07cac68190384d",
+        "plan.json": "eaee4ab05ca341a82d6a96e2409cf26126d566330795acc8254750fecc0aa49b",
+        "execution.json": "5bc59baaff2dc17ba5ab6103d1f8a29e61f53eb4582bc5cffbe399d4f0868eaf"
+      },
+      "record_audit": {
+        "status": "PASS",
+        "records": 2880,
+        "cases": 30,
+        "devices": 960,
+        "distinct_signing_public_keys": 960,
+        "distinct_nonnull_communication_public_keys": 1920,
+        "kinds": {
+          "register": 960,
+          "rotate": 960,
+          "revoke": 960
+        },
+        "replayed_tier_applications": {
+          "local": 2880,
+          "regional": 2880,
+          "global": 2880
+        },
+        "per_case": [
+          {
+            "case_id": 0,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 1,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 2,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 3,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 4,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 5,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 6,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 7,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 8,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 9,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 10,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 11,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 12,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 13,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 14,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 15,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 16,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 17,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 18,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 19,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 20,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 21,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 22,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 23,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 24,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 25,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 26,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 27,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 28,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 29,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          }
+        ],
+        "checks": [
+          "Exact record schemas validated.",
+          "Every signature independently verified using P-256 ECDSA SHA-256 and record-domain bytes.",
+          "Canonical low-S DER and independently derived device ID checked.",
+          "Every version chain is register/rotate/revoke 1/2/3 with exact independently recomputed predecessor digest.",
+          "Signing identity/home-chain stable and issue times nondecreasing.",
+          "All nonnull communication keys distinct in observed data.",
+          "Fresh ledgers replayed every stage through all three tiers and checked current versions and retained history."
+        ]
+      },
+      "functional_csv": {
+        "status": "PASS",
+        "rows": 30,
+        "reconstructed_totals": {
+          "regional_admissions": 2880,
+          "retained_original_records": 2880,
+          "old_binding_accepted_before_global_rotation": 960,
+          "rotated_current_acceptances": 960,
+          "local_admissions": 2880,
+          "old_binding_accepted_before_global_revocation": 960,
+          "old_binding_rejected_after_global_rotation": 960,
+          "remote_lookup_preserves_history": 960,
+          "registered_current_acceptances": 960,
+          "binding_rejected_after_global_revocation": 960,
+          "global_admissions": 2880,
+          "new_challenge_rejected_after_revocation": 960
+        },
+        "method": "Independent journal counts, case topology/seed checks, CSV summation and actual signed-record replay; proof outcomes audited separately where traces exist."
+      },
+      "proof_event_audit": {
+        "status": "NOT_AVAILABLE",
+        "limitation": "This retained run has aggregate decision counts without public proof transcripts. Counts match CSV/summary/scenario cardinalities; individual historical proof decisions cannot be reconstructed."
+      },
+      "payload_audit": {
+        "status": "PASS",
+        "rows": 2880,
+        "method": "Independently canonicalized every signed record; exact ordered equality with record_sizes.csv, then independent statistics."
+      },
+      "timing_audit": {
+        "status": "PASS",
+        "raw_rows": 900,
+        "operations": 9,
+        "samples_per_operation": 100,
+        "method": "No timing rerun. Python statistics median/inclusive quantiles independently recompute min/max/Q1/median/Q3/p95; no experiment summarizer imported.",
+        "statistic_comparisons_including_payload": 147,
+        "relative_and_absolute_tolerance": 1e-12,
+        "max_absolute_difference": 5.551115123125783e-17,
+        "limitation": "Raw table arithmetic verified; warm-up execution, clock calibration and performance generalization are not independently recoverable from samples."
+      }
+    },
+    {
+      "run": "validation002",
+      "status": "PASS",
+      "recorded_source_sha256": {
+        "src/li_lifecycle/__init__.py": "aef40ac67c27ba8e309da55d2b23be8f3a3309a6075e990f5358ad729d18f992",
+        "src/li_lifecycle/core.py": "b1663f0cc263a25665c84854c3d0b17df2bfc98ab5899fd5d0701ac04fb1e7c7",
+        "src/li_lifecycle/possession.py": "bb286c1af2473ede8bdc8fb2c8aec158313fd9b3a6e29ce2d692f3f57bb0f4a9",
+        "experiments/run_validation.py": "a9a2b99194c1c1bf0d4aa288cb97ff11e6cc311e3f37c63625132de662f6bf0a",
+        "experiments/plan.json": "0cca128f927270a3e7dce7373d9fc109f090c02b8fd78c5061da0f99f9a11f9b"
+      },
+      "archived_source_sha256_verified": {
+        "src/li_lifecycle/__init__.py": "aef40ac67c27ba8e309da55d2b23be8f3a3309a6075e990f5358ad729d18f992",
+        "src/li_lifecycle/core.py": "b1663f0cc263a25665c84854c3d0b17df2bfc98ab5899fd5d0701ac04fb1e7c7",
+        "src/li_lifecycle/possession.py": "bb286c1af2473ede8bdc8fb2c8aec158313fd9b3a6e29ce2d692f3f57bb0f4a9",
+        "experiments/run_validation.py": "a9a2b99194c1c1bf0d4aa288cb97ff11e6cc311e3f37c63625132de662f6bf0a",
+        "experiments/plan.json": "0cca128f927270a3e7dce7373d9fc109f090c02b8fd78c5061da0f99f9a11f9b"
+      },
+      "current_source_differences": {},
+      "data_sha256": {
+        "public_records.jsonl": "ec413e6e392e7d2fefd5c6bb3a49e2391bdf55a40da29bdec6d4da948acdbd36",
+        "functional_cases.csv": "9d1df76d29ff6939eaa77e67b6a5d4f187c02683faf4f7792dd15a44d40f1f52",
+        "timing_raw.csv": "38f8bf054b011d77edb97bffc6c9d52239179d1ccfc37c5628007d8e0ccb7431",
+        "record_sizes.csv": "de47a46ab5a9b3309aec6b9a95fff37375589bc2ce67ceb217ae7e59aef0ac9b",
+        "summary.json": "e2251732326c3e6f6a48d848f6c884160731e8cf2f480dfd55ffddb8aa369484",
+        "plan.json": "0cca128f927270a3e7dce7373d9fc109f090c02b8fd78c5061da0f99f9a11f9b",
+        "execution.json": "93dfad063502be7d552afcee1cd0f20134233630b8c7ff81014090497b42f1d1",
+        "public_proof_events.jsonl": "d780490450ce541e300738afe53eac04a481600c949e8a81132c099f9d9d3d50"
+      },
+      "record_audit": {
+        "status": "PASS",
+        "records": 2880,
+        "cases": 30,
+        "devices": 960,
+        "distinct_signing_public_keys": 960,
+        "distinct_nonnull_communication_public_keys": 1920,
+        "kinds": {
+          "register": 960,
+          "rotate": 960,
+          "revoke": 960
+        },
+        "replayed_tier_applications": {
+          "local": 2880,
+          "regional": 2880,
+          "global": 2880
+        },
+        "per_case": [
+          {
+            "case_id": 0,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 1,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 2,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 3,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 4,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 5,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 6,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 7,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 8,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 9,
+            "topology": [
+              4,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 10,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 11,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 12,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 13,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 14,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 15,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 16,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 17,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 18,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 19,
+            "topology": [
+              8,
+              2,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 20,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 21,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 22,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 23,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 24,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 25,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 26,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 27,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 28,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          },
+          {
+            "case_id": 29,
+            "topology": [
+              16,
+              4,
+              1
+            ],
+            "devices": 32,
+            "records": 96
+          }
+        ],
+        "checks": [
+          "Exact record schemas validated.",
+          "Every signature independently verified using P-256 ECDSA SHA-256 and record-domain bytes.",
+          "Canonical low-S DER and independently derived device ID checked.",
+          "Every version chain is register/rotate/revoke 1/2/3 with exact independently recomputed predecessor digest.",
+          "Signing identity/home-chain stable and issue times nondecreasing.",
+          "All nonnull communication keys distinct in observed data.",
+          "Fresh ledgers replayed every stage through all three tiers and checked current versions and retained history."
+        ]
+      },
+      "functional_csv": {
+        "status": "PASS",
+        "rows": 30,
+        "reconstructed_totals": {
+          "regional_admissions": 2880,
+          "retained_original_records": 2880,
+          "old_binding_accepted_before_global_rotation": 960,
+          "rotated_current_acceptances": 960,
+          "local_admissions": 2880,
+          "old_binding_accepted_before_global_revocation": 960,
+          "old_binding_rejected_after_global_rotation": 960,
+          "remote_lookup_preserves_history": 960,
+          "registered_current_acceptances": 960,
+          "binding_rejected_after_global_revocation": 960,
+          "global_admissions": 2880,
+          "new_challenge_rejected_after_revocation": 960
+        },
+        "method": "Independent journal counts, case topology/seed checks, CSV summation and actual signed-record replay; proof outcomes audited separately where traces exist."
+      },
+      "proof_event_audit": {
+        "status": "PASS",
+        "events": 6720,
+        "signature_verified_proofs": 5760,
+        "accepted_proofs": 3840,
+        "rejected_proofs": 1920,
+        "denied_challenge_requests": 960,
+        "reconstructed_endpoint_counts": {
+          "registered_current_acceptances": 960,
+          "old_binding_accepted_before_global_rotation": 960,
+          "old_binding_rejected_after_global_rotation": 960,
+          "rotated_current_acceptances": 960,
+          "old_binding_accepted_before_global_revocation": 960,
+          "binding_rejected_after_global_revocation": 960,
+          "new_challenge_rejected_after_revocation": 960
+        },
+        "checks": [
+          "Every supplied record equals the corresponding signed journal record.",
+          "Every proof signature independently verified.",
+          "Challenge identity/network/service/home-chain/digest/version and time interval independently checked.",
+          "All observed proof nonces canonical and globally unique.",
+          "Current version and acceptance recomputed from each staged supplied ledger record.",
+          "Verdict fields/rejection reasons and every per-case endpoint count match traces and CSV."
+        ],
+        "limitation": "Successful challenge issuance and historical pending-table insertion are implicit in the source path and recorded proof; not separately attested by these events. No duplicate nonce is present, so historical replay attempts are not evidenced by this trace. Targeted probes test single-use rejection. External finality/freshness is not proven."
+      },
+      "payload_audit": {
+        "status": "PASS",
+        "rows": 2880,
+        "method": "Independently canonicalized every signed record; exact ordered equality with record_sizes.csv, then independent statistics."
+      },
+      "timing_audit": {
+        "status": "PASS",
+        "raw_rows": 900,
+        "operations": 9,
+        "samples_per_operation": 100,
+        "method": "No timing rerun. Python statistics median/inclusive quantiles independently recompute min/max/Q1/median/Q3/p95; no experiment summarizer imported.",
+        "statistic_comparisons_including_payload": 147,
+        "relative_and_absolute_tolerance": 1e-12,
+        "max_absolute_difference": 5.551115123125783e-17,
+        "limitation": "Raw table arithmetic verified; warm-up execution, clock calibration and performance generalization are not independently recoverable from samples."
+      }
+    }
+  ],
+  "method_script_sha256": "3af928eca130831c66c36d5b2e6ec011cbbcf036ae413f9f43b861130652b9c8",
+  "scope": "Independent public-record signature/version-chain validation, application replay, proof-trace checks where present, and raw-table count/quantile reconstruction. No frozen source/results changed; no timing rerun.",
+  "unresolved_findings": []
+}

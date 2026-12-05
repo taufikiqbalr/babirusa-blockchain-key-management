@@ -1,0 +1,52 @@
+{
+  "archives": [
+    {
+      "filename": "portable_scientific_release002.zip",
+      "parts": 1,
+      "sha256": "705b1b44d900da2b6050dc6dd08499fa8830ec852cc1ad37757ab5bbfcf5d0e6"
+    },
+    {
+      "filename": "complete_original_journals001.zip",
+      "parts": 3,
+      "sha256": "4c1f8009d84af1cf37fc05fc2ac3b6bcec2c6ad4d4b808f3ec18a73479610228"
+    },
+    {
+      "filename": "portable_review_extension002.zip",
+      "parts": 1,
+      "sha256": "d328d6040fee626849fe0b15235fd0986a9fcbcb8df79f60798347ead037f8ac"
+    },
+    {
+      "filename": "complete_review_journals001.zip",
+      "parts": 1,
+      "sha256": "7afc88e4db48bfd6f2fecc6157cd6b764c8f4410a4dee6b1881985ed36d574e5"
+    },
+    {
+      "filename": "supporting_source_inputs001.zip",
+      "parts": 1,
+      "sha256": "c2d181fd74d39e32e373dcba97b1af0599a280f5bd657cc6b1cc7bbe9bd87529"
+    },
+    {
+      "filename": "complete_supporting_journals001.zip",
+      "parts": 6,
+      "sha256": "5032811ab1776e1d9c400205054eeb157d8005ab592e60483cd1cc0cbb991660"
+    },
+    {
+      "filename": "diagnostic_complete001.zip",
+      "parts": 1,
+      "sha256": "96c24f8106383fde291fa1a64ad118201ad5fe46628d9434ef573d97d4b091d2"
+    },
+    {
+      "filename": "search_limits_original_journals001.zip",
+      "parts": 1,
+      "sha256": "de7ba383260bd05faac6e814196673954eaf32fb9d2dad4cfb24431d7f8fc9aa"
+    },
+    {
+      "filename": "optimize_once_original_journals001.zip",
+      "parts": 1,
+      "sha256": "f34f65d9c64ff713cc5452890852c16bf1e6ecd802679cd69a606383b5a4dd6c"
+    }
+  ],
+  "assets": 16,
+  "scope": "Every full archive and upload-ready part hashed; no reconstruction or scientific execution.",
+  "valid": true
+}

@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "path": "confirmation_comparisons.csv",
+      "sha256": "7eb7aacabc765d9c8df22dbb239e428f24075388013cbe158faf8a4b54a7143a",
+      "bytes": 6279
+    },
+    {
+      "path": "confirmation_summary.csv",
+      "sha256": "f4920065cf744498c562bf86fd1f0cab8be6f642911cb791ff454ccae602d6cc",
+      "bytes": 19482
+    },
+    {
+      "path": "confirmation_case_metrics.csv",
+      "sha256": "17d3ea5699729d6c892fdc9b2ad1b51a26b68de3d37872b1d61f6862b0cdc933",
+      "bytes": 288418
+    },
+    {
+      "path": "operator_summary.json",
+      "sha256": "b198f4c53bcb60268177d4aaa374f3a8fab640bca2da244f69b8ca92c52f7b8d",
+      "bytes": 24165
+    },
+    {
+      "path": "operator_report.md",
+      "sha256": "789f3de25c8d42c8cf6946b31672b897b9100f76efe0d737c9fc017c924d492c",
+      "bytes": 13425
+    },
+    {
+      "path": "development_first_summary.csv",
+      "sha256": "2c7503eae26b6a10e4e3066e844929ef0fcd353343de4e6a3c8776105e261638",
+      "bytes": 23489
+    },
+    {
+      "path": "development_second_summary.csv",
+      "sha256": "5a04f4fd58d560b926de0ddcf493b98245da526c5fd396b88563202203934b76",
+      "bytes": 21661
+    },
+    {
+      "path": "experiment_plan.md",
+      "sha256": "93c2c9960b2aa75efead0959e08ab6e8cdfbe0c305301d98f7f7ef5d266d3838",
+      "bytes": 5823
+    },
+    {
+      "path": "statistical_plan.md",
+      "sha256": "7dd11c3f9286d343e5944f6214d20bacd51fb7b2354f5bb723d3b09b4f4f06f2",
+      "bytes": 5597
+    },
+    {
+      "path": "completed_results.md",
+      "sha256": "cacec429fc35593b917efb5e98a9d8ac7650e4dbadb2e893265175623e7e4314",
+      "bytes": 11576
+    },
+    {
+      "path": "confirmation_statistical_review.md",
+      "sha256": "9df1db90b568f237f11f1208a5d90aefec6878f7197d3d79d13ece3f1a6f9973",
+      "bytes": 12688
+    }
+  ],
+  "scope": "Unchanged completed analysis inputs used to assemble publication tables; these files are not the complete scientific executable or event journals."
+}

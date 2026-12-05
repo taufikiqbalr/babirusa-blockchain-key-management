@@ -1,0 +1,39 @@
+{
+  "application_extension": "extensions/integrated_lifecycle/README.md",
+  "application_extension_revision": "integrated_lifecycle_20261201/validation002",
+  "change_scope": "Integrated signed lifecycle service comparison and corresponding manuscript results; frozen Revision012 optimizer retained. Historical search and ablation studies remain separate.",
+  "editorial_integrity_receipt": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/review/INDEPENDENT_PUBLICATION_AUDIT.json",
+  "editorial_review": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/PACKAGE_README.md",
+  "engine_publication_review": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/review/ENGINE_PUBLICATION_REVIEW.json",
+  "files": {
+    "Manuscript_Revision016.docx": {
+      "bytes": 4411549,
+      "path": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/Manuscript_Revision016.docx",
+      "sha256": "5c5ecc9e001c8a4bee11033453a0bb0b3e5188033ce54e0b7eb13f5c8fd9ad82"
+    },
+    "Manuscript_Revision016.pdf": {
+      "bytes": 3916448,
+      "path": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/Manuscript_Revision016.pdf",
+      "sha256": "330615e6f704fe15adb2b156b21f306529dceaf12bb18b36d7e2f6ec9ce8c8ee"
+    },
+    "Supplementary_Information_Revision016.docx": {
+      "bytes": 11098938,
+      "path": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/Supplementary_Information_Revision016.docx",
+      "sha256": "922d520033cdeddd15a56dd0483778b50a6125a60e1b6f2e1154f2e18d826f85"
+    },
+    "Supplementary_Information_Revision016.pdf": {
+      "bytes": 7887032,
+      "path": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/Supplementary_Information_Revision016.pdf",
+      "sha256": "3799ef085efb3eed27f47b08a5cfed04eedc9c03dbe07f2af6dcc96fe7659882"
+    }
+  },
+  "journal_publication_claimed": false,
+  "manuscript_directory": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016",
+  "novelty_audit": "docs/novelty_revision013/FOCUSED_COMPARISON.md",
+  "preceding_revision_retained": "Revision015",
+  "prior_application_extension": "extensions/li_lifecycle/README.md",
+  "release_index": "provenance/integrated_revision016/RELEASE_INDEX.json",
+  "release_verification": "provenance/integrated_revision016/RELEASE_VERIFICATION.json",
+  "revision": "Revision016",
+  "scientific_method_revision": "Revision012"
+}

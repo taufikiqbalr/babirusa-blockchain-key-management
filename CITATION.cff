@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the accompanying manuscript and this repository."
+title: "Babirusa-inspired architecture optimization for hierarchical blockchain-based IoT key management"
+type: software
+version: "2026.12.05-revision027"
+date-released: "2026-12-05"
+repository-code: "https://github.com/taufikiqbalr/babirusa-blockchain-key-management"
+url: "https://github.com/taufikiqbalr/babirusa-blockchain-key-management"
+authors:
+  - family-names: Ramdhani
+    given-names: Taufik Iqbal
+    affiliation: "Universitas Indonesia; National Research and Innovation Agency (BRIN)"
+    email: "taufik.iqbal@ui.ac.id"
+  - family-names: Harwahyu
+    given-names: Ruki
+    affiliation: "Universitas Indonesia"
+    email: "ruki.h@ui.ac.id"
+  - family-names: Sari
+    given-names: Riri Fitri
+    affiliation: "Universitas Indonesia"
+    email: "riri@ui.ac.id"
+  - family-names: Rochim
+    given-names: Adian Fatchur
+    affiliation: "Universitas Diponegoro"
+    email: "adian@ce.undip.ac.id"
+  - family-names: Arif
+    given-names: Teuku Yuliar
+    affiliation: "Universitas Syiah Kuala"
+    email: "yuliar@usk.ac.id"
+abstract: >-
+  Scientific source code, case-level datasets, statistical reanalysis scripts,
+  figure-generation code, and provenance records for Babirusa-inspired joint
+  architecture optimization in hierarchical blockchain-based IoT key management.
+  The sequential metaheuristic optimizes chain counts, assignments, locations,
+  committee sizes, and leaders under resource and utilization constraints within
+  an existing PBFT-style ordering model.
+keywords:
+  - architecture optimization
+  - hierarchical blockchain
+  - IoT key management
+  - metaheuristic search
+  - reconfiguration cost
+  - cooperative search

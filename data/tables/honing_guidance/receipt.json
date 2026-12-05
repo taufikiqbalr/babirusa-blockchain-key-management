@@ -1,0 +1,175 @@
+{
+  "boundaries": [
+    "All4factorialcellsretaincategoricalhoning;rankrandomsampleswithoutreplacementwithinthesameGbank.",
+    "Gisanengineeringbank/order/compoundproposalpackage,notapurebiologicaloperator.",
+    "Pairedinteractionisacasewisecontrast,nottwo-wayANOVA.",
+    "ForecastscoresandglobalH8aredistinctendpoints;CPU/paidchoicesaredescriptive.",
+    "Historical6.39%full-vs-randomreplacementresultremainscompositeandisnotretroactivelyisolated."
+  ],
+  "choice_events": 405595,
+  "classification_counts": {
+    "qualified_advantage": 8,
+    "qualified_harm": 1,
+    "unresolved": 171
+  },
+  "holm_family": 180,
+  "inputs_sha256": "591087023fbc79ca367d386a2f482283686db01edd95bcb490fdeafe50e02204",
+  "known_outcomes": 1500,
+  "paid_calls": 257020,
+  "planned_runs": 1500,
+  "report_code_sha256": "6f222f78c7d2fc195f390ef49225bc08d7224a1c78db7226ab27dc17d5c1b327",
+  "schema": "honing-guidance/saved-report/v1",
+  "statistics": {
+    "boundary": "The engineering factor combines descriptor prioritization, public leader ranking and compound proposals. The random traversal samples rank-weighted without replacement from the same bank within each G; it remains categorical honing. No pure biological mechanism or physical BFT speedup claim.",
+    "budgets": [
+      "eval256",
+      "cpu80"
+    ],
+    "contrasts": [
+      {
+        "coefficients": {
+          "t0_g1": 1.0,
+          "t1_g1": -1.0
+        },
+        "id": "traversal_guided",
+        "meaning": "FIFO advantage within the engineering-on candidate bank"
+      },
+      {
+        "coefficients": {
+          "t0_g0": 1.0,
+          "t1_g0": -1.0
+        },
+        "id": "traversal_unguided",
+        "meaning": "FIFO advantage within the engineering-off candidate bank"
+      },
+      {
+        "coefficients": {
+          "t1_g0": 1.0,
+          "t1_g1": -1.0
+        },
+        "id": "guidance_fifo",
+        "meaning": "Composite engineering-package advantage under FIFO traversal"
+      },
+      {
+        "coefficients": {
+          "t0_g0": 1.0,
+          "t0_g1": -1.0
+        },
+        "id": "guidance_rankrandom",
+        "meaning": "Composite engineering-package advantage under rank-random traversal"
+      },
+      {
+        "coefficients": {
+          "t0_g0": 0.5,
+          "t0_g1": 0.5,
+          "t1_g0": -0.5,
+          "t1_g1": -0.5
+        },
+        "id": "main_traversal",
+        "meaning": "Equal-cell average FIFO advantage over both guidance conditions"
+      },
+      {
+        "coefficients": {
+          "t0_g0": 0.5,
+          "t0_g1": -0.5,
+          "t1_g0": 0.5,
+          "t1_g1": -0.5
+        },
+        "id": "main_guidance",
+        "meaning": "Equal-cell average engineering-package advantage over both traversal conditions"
+      },
+      {
+        "coefficients": {
+          "t0_g0": -1.0,
+          "t0_g1": 1.0,
+          "t1_g0": 1.0,
+          "t1_g1": -1.0
+        },
+        "id": "interaction",
+        "meaning": "FIFO advantage under engineering-on minus its advantage under engineering-off; paired interaction, not ANOVA"
+      },
+      {
+        "coefficients": {
+          "random_coordinate_bridge": 1.0,
+          "t1_g1": -1.0
+        },
+        "id": "bridge_full",
+        "meaning": "Original random-coordinate replacement minus original full structured-guided configuration"
+      },
+      {
+        "coefficients": {
+          "random_coordinate_bridge": 1.0,
+          "t1_g0": -1.0
+        },
+        "id": "bridge_unguided",
+        "meaning": "Original random-coordinate replacement minus unguided FIFO categorical honing"
+      }
+    ],
+    "declared_before_outcomes": true,
+    "endpoints": [
+      {
+        "direction": "lower",
+        "id": "forecast_score",
+        "unit": "common full 6AK forecast utility"
+      },
+      {
+        "direction": "lower",
+        "id": "global_H8_ms",
+        "unit": "all-original capped 8000-ms global visibility delay"
+      }
+    ],
+    "event_tolerance": 1e-09,
+    "families": [
+      1,
+      2,
+      3,
+      6,
+      9
+    ],
+    "family_size": 180,
+    "independent_blocks": 30,
+    "missing": "Every declared test retains its multiplicity slot. A missing case/cell makes that test unavailable with p=1; never impute a scientific endpoint or reduce N.",
+    "positive_direction": "Positive benefits the named factor or full/unguided reference in minimized endpoints. Positive interaction means the FIFO advantage is larger with the composite engineering package.",
+    "primary_question": "Separate categorical traversal, composite engineering guidance and their paired interaction without calling either factorial traversal a removal of honing.",
+    "qualification": "Available all30; Holm p<.05 with mean, median and sign counts aligned to the claimed direction. Unresolved is not equivalence.",
+    "schema": "honing-guidance/paired-factorial-statistics/v1",
+    "secondary": "Native and outer CPU/wall, paid/model calls, guidance/choice activity, repeat architectures, tier/lifecycle H8, completion, selected S/R/resource use descriptive. Technical/evaluation observations are not independent cases.",
+    "test": "Exact two-sided paired sign on 30 complete case-level linear contrasts; absolute ties <= 1e-9. One Holm180 family includes all endpoints, family counts, budgets and contrasts. No separate ANOVA claim."
+  },
+  "tables": {
+    "aggregate.csv": {
+      "rows": 50,
+      "sha256": "816c933d95e3b1309b2c69bbd0760b08327e449c267b569a81329a6177aa408b"
+    },
+    "cases.csv": {
+      "rows": 1500,
+      "sha256": "38edb12c57d2213851d5d8b72d2e9d05445c3b238b7fdbee809aeba0e6bdfc96"
+    },
+    "choice_log.csv": {
+      "rows": 405595,
+      "sha256": "16420698a8e985defa9835245538116be5d39c85af26ecd668f3abb4bb89a76c"
+    },
+    "convergence.csv": {
+      "rows": 257020,
+      "sha256": "1e63277e6a85e8cce92a0b0e813e08debb52e24e01f0fba209a1bd7a2d299bc0"
+    },
+    "lifecycle.csv": {
+      "rows": 4500,
+      "sha256": "94ae64a35f83ede3a5921001a8b59fb3c4ab8c1e95bfd44653bd913ee202b129"
+    },
+    "paid_calls.csv": {
+      "rows": 257020,
+      "sha256": "31b11cc0ab82228b578949d0c2ec7b528de349fba88c2651f56f3e00d844a9af"
+    },
+    "paired_effects.csv": {
+      "rows": 5400,
+      "sha256": "9a1c112e00bf1561481b1ea4b182267f2bc00c95d835534f7c960443fa9524aa"
+    },
+    "paired_tests.csv": {
+      "rows": 180,
+      "sha256": "52cd998fdb0352f913b942da0c35cef563011276dd6675cbfffbb4098083bc0f"
+    }
+  },
+  "tests": 180,
+  "unknown_outcomes": 0
+}

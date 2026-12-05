@@ -1,0 +1,29 @@
+{
+  "change_scope": "Algorithm presentation and natural journal terminology only; scientific method, source code, data, analyses and experimental results unchanged.",
+  "editorial_integrity_receipt": "docs/editorial_revision014/PUBLICATION_CHECKS.json",
+  "editorial_review": "docs/editorial_revision014/EDITORIAL_SUMMARY.md",
+  "files": {
+    "Manuscript_Revision014.docx": {
+      "bytes": 3902474,
+      "sha256": "e0bfa37586510be96d543100778acbc878fa7c26e2f407b97d05c31e996e8c33"
+    },
+    "Manuscript_Revision014.pdf": {
+      "bytes": 3441990,
+      "sha256": "b1d69f8f14e9b6c26064ed211c606efbe7a8483300736bbc6167ed6c3fa04257"
+    },
+    "Supplementary_Information_Revision014.docx": {
+      "bytes": 9338206,
+      "sha256": "bd3e9be08edacfe12299e936cf3015ec07a149bddd12b9521b69be8ac1fa55b0"
+    },
+    "Supplementary_Information_Revision014.pdf": {
+      "bytes": 6095258,
+      "sha256": "c9464ab4bf2036fa852dd9017cd3250053a85ec4f6337168a03691c2738fb603"
+    }
+  },
+  "formatting_refresh_receipt": "provenance/EDITORIAL_Revision014_FORMATTING_REFRESH.json",
+  "journal_publication_claimed": false,
+  "novelty_audit": "docs/novelty_revision013/FOCUSED_COMPARISON.md",
+  "preceding_revision_retained": "Revision013",
+  "revision": "Revision014",
+  "scientific_method_revision": "Revision012"
+}

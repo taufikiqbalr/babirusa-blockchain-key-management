@@ -1,0 +1,4 @@
+comparator,cases,native_repetitions_per_case,babirusa_mean,comparator_mean,advantage_ms,ci_low,ci_high,relative_reduction_pct,uncertainty
+matched_local,12,5,584.1902573267477,586.9901881320794,2.799930805331788,-9.50826604384778,15.108127654511357,0.47699788888153816,descriptive unstratified case-paired t interval after averaging native repeats
+greedy,12,5,584.1902573267477,605.2358912406545,21.045633913906745,-7.844930889959532,49.936198717773024,3.4772613816351745,descriptive unstratified case-paired t interval after averaging native repeats
+memetic_ga,12,5,584.1902573267477,605.7660727512517,21.57581542450411,3.275663937871606,39.875966911136615,3.5617404795405037,descriptive unstratified case-paired t interval after averaging native repeats

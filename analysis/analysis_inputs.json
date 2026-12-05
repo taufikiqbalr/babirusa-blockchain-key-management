@@ -1,0 +1,352 @@
+{
+  "campaigns": {
+    "cooperation_development": {
+      "analysis_seed": 2211960100,
+      "assigned_runs": 360,
+      "bundle_directory": "portable_scientific_release001",
+      "expected": {
+        "comparisons.csv": {
+          "relative": "data/cooperation_development/comparisons.csv",
+          "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+        },
+        "summary.csv": {
+          "relative": "data/cooperation_development/summary.csv",
+          "sha256": "8bbee185215c813d144ea809456198d7b212942eddfe048b82902c91c3874abb"
+        }
+      },
+      "extra_files": {
+        "data/cooperation_development/comparisons.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/development001/analysis001/comparisons.csv",
+          "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+        },
+        "data/cooperation_development/summary.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/development001/analysis001/summary.csv",
+          "sha256": "8bbee185215c813d144ea809456198d7b212942eddfe048b82902c91c3874abb"
+        }
+      },
+      "independent_cases": 24,
+      "inputs": [],
+      "manifest_sha256": "0aa2e1daf5e0fbf3b2e0248e9f0179b210fbb483f0ca6ec8a56f11629e7d6ebd",
+      "plan": {
+        "bytes": 258630,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/development001/plan.json",
+        "roles": [
+          "campaign_metadata"
+        ],
+        "sha256": "eb45845969541518de3bfe57adc0606969c967f08cceb5726148dcd35b9cb15c"
+      },
+      "runner_sha256": "9db76f99a32d0c6f7e5ef1e44894833a42d22c84cd4fb3ff15bc03e4399e865f",
+      "source_freeze": {
+        "bytes": 112,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/development001/freeze.json",
+        "roles": [
+          "campaign_metadata"
+        ],
+        "sha256": "0919922bc44de5dab050b2e37adeb9c7882708979fe081982732d8c18cae81d6"
+      }
+    },
+    "cooperation_stress": {
+      "analysis_seed": 2251960100,
+      "assigned_runs": 36,
+      "bundle_directory": "portable_scientific_release001",
+      "expected": {
+        "comparisons.csv": {
+          "relative": "data/cooperation_stress/comparisons.csv",
+          "sha256": "3c90b5cb6a5b6bc3f59bc37f3383b0e6548c48be0b75ed74631643ad0dd16ae2"
+        },
+        "paired_endpoints.csv": {
+          "relative": "data/cooperation_stress/paired_endpoints.csv",
+          "sha256": "46784c2e04d74cfbac34b151e30e77263add0f96b65ba66683d723db07d53a74"
+        },
+        "summary.csv": {
+          "relative": "data/cooperation_stress/summary.csv",
+          "sha256": "47c904cb298db23044d341e976ead93b2e4ffd834f71ec1f8bd919197ecba470"
+        }
+      },
+      "extra_files": {
+        "data/cooperation_stress/comparisons.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/stress001/analysis001/comparisons.csv",
+          "sha256": "3c90b5cb6a5b6bc3f59bc37f3383b0e6548c48be0b75ed74631643ad0dd16ae2"
+        },
+        "data/cooperation_stress/paired_endpoints.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/stress001/analysis001/paired_endpoints.csv",
+          "sha256": "46784c2e04d74cfbac34b151e30e77263add0f96b65ba66683d723db07d53a74"
+        },
+        "data/cooperation_stress/summary.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/stress001/analysis001/summary.csv",
+          "sha256": "47c904cb298db23044d341e976ead93b2e4ffd834f71ec1f8bd919197ecba470"
+        }
+      },
+      "independent_cases": 12,
+      "inputs": [],
+      "manifest_sha256": "0aa2e1daf5e0fbf3b2e0248e9f0179b210fbb483f0ca6ec8a56f11629e7d6ebd",
+      "plan": {
+        "bytes": 185905,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/stress001/plan.json",
+        "roles": [
+          "campaign_metadata"
+        ],
+        "sha256": "6362e33a2213a249bcd36ac14f54430d4e2dc4574d67030d015d7fe3e0d40eda"
+      },
+      "runner_sha256": "9db76f99a32d0c6f7e5ef1e44894833a42d22c84cd4fb3ff15bc03e4399e865f",
+      "source_freeze": {
+        "bytes": 112,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/stress001/freeze.json",
+        "roles": [
+          "campaign_metadata"
+        ],
+        "sha256": "57b47ed18c62ca41af675ff3f2ec86f9a7ee7d6483b80b532e64061e08f2b754"
+      }
+    },
+    "cooperation_validation": {
+      "analysis_seed": 2231960100,
+      "assigned_runs": 1152,
+      "bundle_directory": "portable_scientific_release001",
+      "expected": {
+        "comparisons.csv": {
+          "relative": "data/cooperation_validation/comparisons.csv",
+          "sha256": "bf305b41293d7513a4c6347927d08cbf9665328d3f327cec5e40e85a16b34acb"
+        },
+        "paired_endpoints.csv": {
+          "relative": "data/cooperation_validation/paired_endpoints.csv",
+          "sha256": "bd4dbdfec8eca26353034a2847e07016977f0df217636696debccf01feed5eb9"
+        },
+        "summary.csv": {
+          "relative": "data/cooperation_validation/summary.csv",
+          "sha256": "a8aba320ca3ed1e8de343f1163f68e1c9c6b8083378e0feaab14a31fc0deea01"
+        }
+      },
+      "extra_files": {
+        "data/cooperation_validation/comparisons.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/validation001/analysis001/comparisons.csv",
+          "sha256": "bf305b41293d7513a4c6347927d08cbf9665328d3f327cec5e40e85a16b34acb"
+        },
+        "data/cooperation_validation/paired_endpoints.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/validation001/analysis001/paired_endpoints.csv",
+          "sha256": "bd4dbdfec8eca26353034a2847e07016977f0df217636696debccf01feed5eb9"
+        },
+        "data/cooperation_validation/summary.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/validation001/analysis001/summary.csv",
+          "sha256": "a8aba320ca3ed1e8de343f1163f68e1c9c6b8083378e0feaab14a31fc0deea01"
+        }
+      },
+      "independent_cases": 48,
+      "inputs": [],
+      "manifest_sha256": "0aa2e1daf5e0fbf3b2e0248e9f0179b210fbb483f0ca6ec8a56f11629e7d6ebd",
+      "plan": {
+        "bytes": 514537,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/validation001/plan.json",
+        "roles": [
+          "campaign_metadata"
+        ],
+        "sha256": "fecc162983397b0a54122f38e20cc5f8d3dcec8902c3d962cffa5c2493799da6"
+      },
+      "runner_sha256": "9db76f99a32d0c6f7e5ef1e44894833a42d22c84cd4fb3ff15bc03e4399e865f",
+      "source_freeze": {
+        "bytes": 112,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/validation001/freeze.json",
+        "roles": [
+          "campaign_metadata"
+        ],
+        "sha256": "b7a712427de707db5e49e04a956417d878c3e0b3ba7ed63591b8322f71a8724a"
+      }
+    },
+    "reconfiguration_validation": {
+      "analysis_seed": 2027310100,
+      "assigned_runs": 1536,
+      "bundle_directory": "portable_scientific_release001",
+      "episode_table": "data/reconfiguration_validation/episodes.csv",
+      "expected": {
+        "case_means.csv": {
+          "relative": "data/reconfiguration_validation/case_means.csv",
+          "sha256": "c8e7a95458e9a624d67b2cba35e80365b783257e8da12ff9e9d139f195262eb5"
+        },
+        "contrasts.csv": {
+          "relative": "data/reconfiguration_validation/contrasts.csv",
+          "sha256": "ce720f1b21a415ddd67f1c68576c9e830dea6b9345d56e346b9e5913a033326d"
+        },
+        "paired_differences.csv": {
+          "relative": "data/reconfiguration_validation/paired_differences.csv",
+          "sha256": "a6ebbe68dc0b94caa206a2cb645e784f3a2a7b5b092193fbf60fdad0c7650426"
+        }
+      },
+      "extra_files": {
+        "data/reconfiguration_validation/case_means.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/transition_aware_search_20261122/validation001/report001/case_means.csv",
+          "sha256": "c8e7a95458e9a624d67b2cba35e80365b783257e8da12ff9e9d139f195262eb5"
+        },
+        "data/reconfiguration_validation/contrasts.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/transition_aware_search_20261122/validation001/report001/contrasts.csv",
+          "sha256": "ce720f1b21a415ddd67f1c68576c9e830dea6b9345d56e346b9e5913a033326d"
+        },
+        "data/reconfiguration_validation/episodes.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/transition_aware_search_20261122/validation001/report001/episodes.csv",
+          "sha256": "818983744cd1b3d2f312cd62f4ab637c0b21b00de436619f4315ed01c5ced3a8"
+        },
+        "data/reconfiguration_validation/paired_differences.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/transition_aware_search_20261122/validation001/report001/paired_differences.csv",
+          "sha256": "a6ebbe68dc0b94caa206a2cb645e784f3a2a7b5b092193fbf60fdad0c7650426"
+        }
+      },
+      "independent_cases": 48,
+      "inputs": [],
+      "manifest_sha256": "0aa2e1daf5e0fbf3b2e0248e9f0179b210fbb483f0ca6ec8a56f11629e7d6ebd",
+      "plan": {
+        "bytes": 2737473,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/transition_aware_search_20261122/validation001/plan.json",
+        "roles": [
+          "campaign_metadata"
+        ],
+        "sha256": "25a4d8af33dc99eefa7f80d15ef7bf439d2e8951b2ddaf47d011c5d0554670ad"
+      },
+      "runner_sha256": "9db76f99a32d0c6f7e5ef1e44894833a42d22c84cd4fb3ff15bc03e4399e865f",
+      "source_freeze": {
+        "bytes": 113,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/transition_aware_search_20261122/validation001/freeze.json",
+        "roles": [
+          "campaign_metadata"
+        ],
+        "sha256": "c73efdbbe30bafc564d9e4c8723fb303830e44da4e1276d1a9cd96f8f3c4dda6"
+      }
+    },
+    "review_controls": {
+      "analysis_seed": 2281960100,
+      "assigned_runs": 672,
+      "bundle_directory": "portable_review_extension001",
+      "expected": {
+        "comparisons.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/analysis001/comparisons.csv",
+          "sha256": "bf02da2e27f8d3324f571fcefc661472145446fe9b11191c06278b9ace91e85f"
+        },
+        "means.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/analysis001/means.csv",
+          "sha256": "a0defb980e7f54f0dd2bb71e7d25205877fe15f20326dba1fa7d1921676df445"
+        }
+      },
+      "extra_files": {},
+      "independent_cases": 48,
+      "inputs": [],
+      "manifest_sha256": "760b7ee95379c40c01b1ee90a0a4980165a9177e9fd19433ac24fd1c6ab65903",
+      "plan": {
+        "bytes": 232546,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/plan.json",
+        "roles": [
+          "campaign_metadata",
+          "analysis_input"
+        ],
+        "sha256": "9e628cbca03b30a4c3e4d3573c9b3667c190f7d04685779c935926fadaae9e45"
+      },
+      "runner_sha256": "9db76f99a32d0c6f7e5ef1e44894833a42d22c84cd4fb3ff15bc03e4399e865f",
+      "source_freeze": {
+        "bytes": 115,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/freeze.json",
+        "roles": [
+          "campaign_metadata"
+        ],
+        "sha256": "6f222ad0fa363802dca8ab06cc163699c4372e982652ffd202fe21438e2d2bb7"
+      }
+    },
+    "review_sensitivity": {
+      "analysis_seed": 2291960100,
+      "assigned_runs": 504,
+      "bundle_directory": "portable_review_extension001",
+      "expected": {
+        "comparisons.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/sensitivity001/analysis001/comparisons.csv",
+          "sha256": "b8c7795ef806e139446bfaa2f7c2e841c25dc53a39baa55924ac830fd519b687"
+        },
+        "means.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/sensitivity001/analysis001/means.csv",
+          "sha256": "2c0a49fb3a97beaad3cca0ab433a4aa52456b5aa40f3e191208b966b327ccde9"
+        },
+        "sensitivity_changes.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/sensitivity001/analysis001/sensitivity_changes.csv",
+          "sha256": "7b8b1ab5e48bb457a0cc7dc439c20f1c351bb755ff9ba84d1fb9e929b568b55f"
+        }
+      },
+      "extra_files": {},
+      "independent_cases": 24,
+      "inputs": [],
+      "manifest_sha256": "760b7ee95379c40c01b1ee90a0a4980165a9177e9fd19433ac24fd1c6ab65903",
+      "plan": {
+        "bytes": 234537,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/sensitivity001/plan.json",
+        "roles": [
+          "campaign_metadata",
+          "analysis_input"
+        ],
+        "sha256": "aaccb4e0980e8b1d0aa4feca189e399529c8aef746dcf3eec0f830658a84819a"
+      },
+      "runner_sha256": "9db76f99a32d0c6f7e5ef1e44894833a42d22c84cd4fb3ff15bc03e4399e865f",
+      "source_freeze": {
+        "bytes": 115,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/sensitivity001/freeze.json",
+        "roles": [
+          "campaign_metadata"
+        ],
+        "sha256": "3fe039ef74f17d6cd1a9cde619dbccd016c7047b43999fb36c90dc4e5f0cc0a2"
+      }
+    },
+    "review_timing": {
+      "analysis_seed": 2301960100,
+      "assigned_runs": 240,
+      "bundle_directory": "portable_review_extension001",
+      "expected": {
+        "comparisons.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/timing001/analysis001/comparisons.csv",
+          "sha256": "0384f747ca87c6375b15e9fd401fdefed82b084b4bde48c5d5b70129606ffd20"
+        },
+        "means.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/timing001/analysis001/means.csv",
+          "sha256": "0dbe2ce34f077bb904b4b965a40de68fb4f11c173b724826880972515bc5ed6a"
+        },
+        "timing_case_means.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/timing001/analysis001/timing_case_means.csv",
+          "sha256": "bcb3bc11ef313c2e0c86ec0de1865965ec0ead91a6564553e9c7163c077c5b0e"
+        },
+        "timing_variation.csv": {
+          "original": "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/timing001/analysis001/timing_variation.csv",
+          "sha256": "ae1d882d3de225235b6e7e74d86dc914d18e17ca39ca14ea184cd096319ccd2b"
+        }
+      },
+      "extra_files": {},
+      "independent_cases": 12,
+      "inputs": [],
+      "manifest_sha256": "760b7ee95379c40c01b1ee90a0a4980165a9177e9fd19433ac24fd1c6ab65903",
+      "plan": {
+        "bytes": 87002,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/timing001/plan.json",
+        "roles": [
+          "campaign_metadata",
+          "analysis_input"
+        ],
+        "sha256": "6f96023653efad773223deefc68f40ccfd1319c7bb7e45b3ceca84f474c54742"
+      },
+      "runner_sha256": "9db76f99a32d0c6f7e5ef1e44894833a42d22c84cd4fb3ff15bc03e4399e865f",
+      "source_freeze": {
+        "bytes": 115,
+        "included_in_portable": true,
+        "relative": "files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/timing001/freeze.json",
+        "roles": [
+          "campaign_metadata"
+        ],
+        "sha256": "c93cbd78f3a120e72bd14bb6a5840e807b2ea079cd9a2dfd3e5fb2302f558f44"
+      }
+    }
+  },
+  "schema": "abobft/reviewer-reanalysis/v1",
+  "scope": "Exact archived case tables; unchanged report functions; no new experiment"
+}

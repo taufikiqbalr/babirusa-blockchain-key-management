@@ -1,0 +1,27 @@
+# Publication figures
+
+- Figure 1 (main): `assets/Fig1_hierarchy_controller.png`
+- Figure 2 (main): `assets/Fig2_bounded_family_flow.png`
+- Figure 3 (main): `assets/Fig9_global_paired_comparison.png`
+- Figure 4 (main): `assets/Fig10_hierarchical_service.png`
+- Figure 5 (main): `assets/Fig11_adaptation_costs.png`
+- Figure 6 (main): `assets/Fig13_cooperation_convergence.png`
+- Figure 7 (main): `assets/Fig14_cooperation_paired_effects.png`
+- Figure 8 (main): `assets/Fig15_cooperation_hierarchical_service.png`
+- Figure 9 (main): `assets/Fig16_sequential_stage_efficiency.png`
+- Figure S1 (supplement): `assets/FigS1_all_paired_service_effects.png`
+- Figure S2 (supplement): `assets/FigS2_honing_guidance_family_counts.png`
+- Figure S3 (supplement): `assets/FigS3_paid_architecture_exploration.png`
+- Figure S4 (supplement): `assets/FigS4_paid_index_companion.png`
+- Figure S5 (supplement): `assets/FigS5_adaptive_architecture_choices.png`
+- Figure S6 (supplement): `assets/Fig3_complete_optimizer_comparison.png`
+- Figure S7 (supplement): `assets/Fig7_paired_latency_reductions.png`
+- Figure S8 (supplement): `assets/Fig8_hierarchical_service_endpoints.png`
+- Figure S9 (supplement): `assets/Fig5_architecture_restriction_effects.png`
+- Figure S10 (supplement): `assets/Fig6_bulk_preparation_tradeoffs.png`
+- Figure S11 (supplement): `assets/FigS_architecture_visitation_3d.png`
+- Figure S12 (supplement): `assets/FigS_actual_installations_evaluation.png`
+- Figure S13 (supplement): `assets/FigS_actual_installations_processor_time.png`
+- Figure S14 (supplement): `assets/Fig4_action_efficiency.png`
+- Figure S15 (supplement): `assets/Fig12_current_operator_efficiency.png`
+- Figure S16 (supplement): `assets/FigS_cooperation_stress.png`

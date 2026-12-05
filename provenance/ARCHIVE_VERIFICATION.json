@@ -1,0 +1,57 @@
+{
+  "archives": [
+    {
+      "all_member_crc_verified": true,
+      "bytes": 132424067,
+      "documentation_revision": 2,
+      "filename": "portable_scientific_release002.zip",
+      "internal_directory": "portable_scientific_release001",
+      "manifest_sha256": "0aa2e1daf5e0fbf3b2e0248e9f0179b210fbb483f0ca6ec8a56f11629e7d6ebd",
+      "release_id": "abobft-review-completion-20261128-v1",
+      "scientific_bytes_verified_unchanged": true,
+      "sha256": "705b1b44d900da2b6050dc6dd08499fa8830ec852cc1ad37757ab5bbfcf5d0e6",
+      "supersedes": "portable_scientific_release001.zip"
+    },
+    {
+      "bytes": 2748766275,
+      "filename": "complete_original_journals001.zip",
+      "sha256": "4c1f8009d84af1cf37fc05fc2ac3b6bcec2c6ad4d4b808f3ec18a73479610228"
+    },
+    {
+      "all_member_crc_verified": true,
+      "bytes": 190111296,
+      "documentation_revision": 2,
+      "filename": "portable_review_extension002.zip",
+      "internal_directory": "portable_review_extension001",
+      "manifest_sha256": "760b7ee95379c40c01b1ee90a0a4980165a9177e9fd19433ac24fd1c6ab65903",
+      "release_id": "abobft-review-controls-20261128-v1",
+      "scientific_bytes_verified_unchanged": true,
+      "sha256": "d328d6040fee626849fe0b15235fd0986a9fcbcb8df79f60798347ead037f8ac",
+      "supersedes": "portable_review_extension001.zip"
+    },
+    {
+      "bytes": 1366862296,
+      "filename": "complete_review_journals001.zip",
+      "sha256": "7afc88e4db48bfd6f2fecc6157cd6b764c8f4410a4dee6b1881985ed36d574e5"
+    },
+    {
+      "bytes": 136434975,
+      "filename": "supporting_source_inputs001.zip",
+      "sha256": "c2d181fd74d39e32e373dcba97b1af0599a280f5bd657cc6b1cc7bbe9bd87529"
+    },
+    {
+      "bytes": 6101111483,
+      "filename": "complete_supporting_journals001.zip",
+      "sha256": "5032811ab1776e1d9c400205054eeb157d8005ab592e60483cd1cc0cbb991660"
+    },
+    {
+      "bytes": 684562286,
+      "filename": "diagnostic_complete001.zip",
+      "sha256": "96c24f8106383fde291fa1a64ad118201ad5fe46628d9434ef573d97d4b091d2"
+    }
+  ],
+  "journals_preserved": 14484,
+  "public_deposition_performed": false,
+  "valid": true,
+  "verification": "All seven current ZIP sizes and SHA-256 digests rechecked; earlier CRC receipts retained"
+}

@@ -1,0 +1,26 @@
+{
+  "additional_email_locations_requiring_context": {},
+  "credential_pattern_file_matches": [],
+  "docx_xml_archives_scanned": 2,
+  "gzip_json_examples_or_inputs_scanned": 1750,
+  "host_identity_field_locations_requiring_context": [],
+  "over_50_MiB": [],
+  "scope": "Only Git-candidate artifacts in the new research repository; common credential patterns, sensitive filenames, contextual email/host fields, symlinks and sizes. No unrelated directories scanned. Not a full security audit.",
+  "suspicious_filename_matches": [],
+  "symlink_escapes": [],
+  "symlinks": [
+    "data/tables/cooperation_development",
+    "data/tables/cooperation_stress",
+    "data/tables/cooperation_validation",
+    "data/tables/historical_record_endpoints",
+    "data/tables/reconfiguration_validation",
+    "data/tables/review_controls",
+    "data/tables/review_sensitivity",
+    "data/tables/review_timing",
+    "studies/optimize_once/INDEPENDENT_REVIEW.md",
+    "studies/optimize_once/RESULTS.md",
+    "studies/search_limits/INDEPENDENT_REVIEW.md",
+    "studies/search_limits/RESULTS.md"
+  ],
+  "text_files_scanned": 4180
+}

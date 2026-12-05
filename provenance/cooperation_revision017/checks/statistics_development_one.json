@@ -1,0 +1,14 @@
+{
+  "all_released_statistics_reproduced": true,
+  "case_table_sha256": "e6732718f41691e0800c94137eec12d7e3880b95bc386b83a884ce6e6e715e5d",
+  "cases": 24,
+  "comparison_rows": 18,
+  "native_performance_remeasured": false,
+  "output": "/mnt/hdd/cooperation_portability_revision017/work/statistics_development_one",
+  "raw_journal_reextraction": false,
+  "runs": 240,
+  "source_formulas_unchanged": true,
+  "study": "cooperative_development002",
+  "summary_rows": 170,
+  "valid": true
+}

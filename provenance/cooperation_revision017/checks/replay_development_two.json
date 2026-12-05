@@ -1,0 +1,13 @@
+{
+  "controller_audits": 4,
+  "dynamic_imports": {
+    "_frozen_confirmatory_deployment": "/mnt/hdd/taufik_abobft_confirmatory_20261103/deployment.py"
+  },
+  "full_service_replay": true,
+  "method": "branch_narrow",
+  "native_performance_remeasured": false,
+  "original_workspace_required": false,
+  "run": 3,
+  "study": "isolation_development001",
+  "valid": true
+}

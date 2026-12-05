@@ -1,0 +1,165 @@
+{
+  "asset_restoration": {
+    "all_fragment_and_full_file_hashes_valid": true,
+    "checked_assets": 95,
+    "restored_files": 3511
+  },
+  "compact_preview_verification_receipts_included": true,
+  "complete_reanalysis": {
+    "path": "/mnt/hdd/taufik_integrated_lifecycle_release_20261201/reproduction_preview002/analysis_receipt.json",
+    "result": {
+      "action": "analyse",
+      "complete_raw_accounting_audits": 3,
+      "manifest_sha256": "bfc817e9a974a7ecefa09d8a4ab1583dc220f47fc94631656f8041afb5bb12e2",
+      "native_performance_remeasured": false,
+      "original_workspace_required": false,
+      "output": "/mnt/hdd/taufik_integrated_lifecycle_release_20261201/reanalysis_preview002",
+      "scientific_formulas_reimplemented": false,
+      "valid": true
+    },
+    "sha256": "02d9e009734de71d3b01f5f4708cbee88035a7b089b0a515d28dbec2cd892903"
+  },
+  "existing_3081_snapshot_files_preserved": true,
+  "isolated_preview_native_examples_passed": 1,
+  "isolated_preview_saved_clock_replays_passed": 9,
+  "native_example_is_new_performance_comparison": false,
+  "packaging_integrity_tests_passed": 4,
+  "preview_outputs_in_public_subset": false,
+  "publication_and_raw_audits_included": true,
+  "reanalysis_numeric_csvs_identical": 18,
+  "receipts": [
+    {
+      "path": "/mnt/hdd/taufik_integrated_lifecycle_release_20261201/repository_verify002.json",
+      "result": {
+        "all_data_present": false,
+        "completed_runs": 684,
+        "files": 2512,
+        "manifest_sha256": "a651256c86aaca1de333ee47d3c9a7cbad80e7fe9920cd245069f9d35a6abd50",
+        "mode": "complete",
+        "native_performance_remeasured": false,
+        "scientific_source_files": 91,
+        "total_bound_files": 3501,
+        "valid": true
+      },
+      "sha256": "d42b60e954ede2744cfb238668c5f32de61182b3db19d38aa511e62106a657dd"
+    },
+    {
+      "path": "/mnt/hdd/taufik_integrated_lifecycle_release_20261201/repository_smoke002.json",
+      "result": {
+        "action": "smoke",
+        "administrative_installs": 4,
+        "all_data_present": false,
+        "completed_runs": 684,
+        "dynamic_source_loads": {
+          "_frozen_confirmatory_deployment": "/mnt/hdd/taufik_abobft_confirmatory_20261103/deployment.py"
+        },
+        "files": 2512,
+        "manifest_sha256": "a651256c86aaca1de333ee47d3c9a7cbad80e7fe9920cd245069f9d35a6abd50",
+        "mode": "complete",
+        "native_performance_remeasured": false,
+        "original_workspace_required": false,
+        "scientific_source_files": 91,
+        "scope": "Correctness-only fixture clock; no scientific performance result",
+        "signed_records": 9,
+        "tier_applications": 27,
+        "total_bound_files": 3501,
+        "valid": true
+      },
+      "sha256": "d833dfe343fdbb61041d1b2876f2f0a21f4082a06164ab5746304f4208d06aca"
+    },
+    {
+      "path": "/mnt/hdd/taufik_integrated_lifecycle_release_20261201/repository_replay002.json",
+      "result": {
+        "action": "replay",
+        "case": 0,
+        "condition": "nominal",
+        "dynamic_source_loads": {
+          "_frozen_confirmatory_deployment": "/mnt/hdd/taufik_abobft_confirmatory_20261103/deployment.py"
+        },
+        "journal": null,
+        "manifest_sha256": "a651256c86aaca1de333ee47d3c9a7cbad80e7fe9920cd245069f9d35a6abd50",
+        "method": "coherent_sequential",
+        "native_performance_is_new_confirmatory_comparison": false,
+        "native_performance_remeasured": false,
+        "original_journal_assignment_verified": true,
+        "original_workspace_required": false,
+        "run": 2,
+        "valid": true
+      },
+      "sha256": "2864daea36f094d1fac6d07b026a8d1ddb803ebff5771c2c30a1e541b70cc69c"
+    },
+    {
+      "path": "/mnt/hdd/taufik_integrated_lifecycle_release_20261201/repository_preservation_and_size002.json",
+      "result": {
+        "changed_scientific_snapshot_files": [],
+        "files_at_or_above_100_MiB": [],
+        "git_staging_or_upload_performed": false,
+        "git_visible_regular_files": 8684,
+        "largest_git_visible_files": [
+          {
+            "bytes": 40544131,
+            "path": "snapshots/supporting/files/home/taufik/abobft_hierarchical/revisions/architecture_neighborhood_20261114/validation001/report001/operators.csv"
+          },
+          {
+            "bytes": 40373181,
+            "path": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/Revision016_Author_Review_Package.zip"
+          },
+          {
+            "bytes": 20892419,
+            "path": "snapshots/supporting/files/mnt/hdd/taufik_abobft_family_efficiency_20261103/validation001/report001/action_efficiency.csv"
+          },
+          {
+            "bytes": 18741943,
+            "path": "snapshots/honing_guidance/files/mnt/hdd/taufik_abobft_honing_guidance_20261103/validation001/plan.json"
+          },
+          {
+            "bytes": 18741943,
+            "path": "snapshots/honing_guidance/files/mnt/hdd/taufik_abobft_honing_guidance_20261103/plan.json"
+          },
+          {
+            "bytes": 11098938,
+            "path": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/Supplementary_Information_Revision016.docx"
+          },
+          {
+            "bytes": 10186046,
+            "path": "extensions/li_lifecycle/results/validation002/public_proof_events.jsonl"
+          },
+          {
+            "bytes": 9575042,
+            "path": "extensions/integrated_lifecycle/files/home/taufik/abobft_hierarchical/manuscript/discover_ai_20261201_revision016/source/Supplementary_Information_Revision015.docx"
+          },
+          {
+            "bytes": 9575042,
+            "path": "docs/paper/Supplementary_Information_Revision015.docx"
+          },
+          {
+            "bytes": 9338206,
+            "path": "docs/paper/Supplementary_Information_Revision014.docx"
+          }
+        ],
+        "scientific_snapshot_files": 3081,
+        "valid": true
+      },
+      "sha256": "c0cd523b505106d93ebbc668401da276f25e5cec0d57f6183be82ede8a063c74"
+    },
+    {
+      "path": "/mnt/hdd/taufik_integrated_lifecycle_release_20261201/complete_asset_restore_verify002.json",
+      "result": {
+        "all_data_present": true,
+        "completed_runs": 684,
+        "files": 3501,
+        "manifest_sha256": "ddcc5e73c3b9dacca28286cc8a5e4b5a5c86b02498dc8d19890e093e902d20d2",
+        "mode": "complete",
+        "native_performance_remeasured": false,
+        "scientific_source_files": 91,
+        "total_bound_files": 3501,
+        "valid": true
+      },
+      "sha256": "17d3a8ea3f37e4dbd97046c833e597d9a23773a35e8b8091118c4a573aebbbf6"
+    }
+  ],
+  "release_index_sha256": "f8af5031a138acfc7558840231bfd119b21b3e889e070da7897cf3d9b9f622a4",
+  "schema": "integrated-lifecycle/release-verification/v1",
+  "scientific_source_and_primary_inputs_modified": false,
+  "valid": true
+}

@@ -1,0 +1,10 @@
+{
+  "valid": true,
+  "files": 73,
+  "source_files_byte_identical": true,
+  "all_publication_readme_links_valid": true,
+  "main_docx_sha256": "3c19656b993ccb8558dbd2e0c6aead317aa50f725d971fa1d8ab3863dcc05f18",
+  "supplement_docx_sha256": "90e0bb4f6a064bdb9c8874e1392aab79bcc724aa9f54b3afd3401277a5235ce0",
+  "publication_manifest_sha256": "5bab2eafad2f97b6238eb9c510fdb34697aa9765fadfc01734ef640eeada6b6f",
+  "public_upload_performed": false
+}

@@ -1,0 +1,79 @@
+{
+  "additional_email_locations_requiring_context": {},
+  "changed_editorial_paths": [
+    "docs/editorial_revision014/EDITORIAL_SUMMARY.md",
+    "docs/editorial_revision014/PUBLICATION_CHECKS.json",
+    "docs/paper/Manuscript_Revision014.docx",
+    "docs/paper/Manuscript_Revision014.pdf",
+    "docs/paper/Supplementary_Information_Revision014.docx",
+    "docs/paper/Supplementary_Information_Revision014.pdf",
+    "provenance/CURRENT_MANUSCRIPT.json",
+    "provenance/EDITORIAL_Revision014_FORMATTING_REFRESH.json",
+    "provenance/repository_files.json",
+    "provenance/repository_inventory.json"
+  ],
+  "credential_pattern_file_matches": [],
+  "current_paper_files": {
+    "Manuscript_Revision014.docx": {
+      "bytes": 3902474,
+      "sha256": "e0bfa37586510be96d543100778acbc878fa7c26e2f407b97d05c31e996e8c33"
+    },
+    "Manuscript_Revision014.pdf": {
+      "bytes": 3441990,
+      "sha256": "b1d69f8f14e9b6c26064ed211c606efbe7a8483300736bbc6167ed6c3fa04257"
+    },
+    "Supplementary_Information_Revision014.docx": {
+      "bytes": 9338206,
+      "sha256": "bd3e9be08edacfe12299e936cf3015ec07a149bddd12b9521b69be8ac1fa55b0"
+    },
+    "Supplementary_Information_Revision014.pdf": {
+      "bytes": 6095258,
+      "sha256": "c9464ab4bf2036fa852dd9017cd3250053a85ec4f6337168a03691c2738fb603"
+    }
+  },
+  "files_scanned": [
+    "docs/paper/Manuscript_Revision014.docx",
+    "docs/paper/Manuscript_Revision014.pdf",
+    "docs/paper/Supplementary_Information_Revision014.docx",
+    "docs/paper/Supplementary_Information_Revision014.pdf",
+    "docs/editorial_revision014/EDITORIAL_SUMMARY.md",
+    "docs/editorial_revision014/PUBLICATION_CHECKS.json",
+    "provenance/CURRENT_MANUSCRIPT.json"
+  ],
+  "frozen_artifacts_receipt_sha256": "443723c74edb1fd9014755e33830336d29fb34da2214e6dee98cfd6282d9a1db",
+  "host_identity_field_locations_requiring_context": [],
+  "new_experiments_executed": false,
+  "over_50_MiB": [],
+  "previous_repository_manifest_sha256": "694e78cd361428d9ecce32ae77153baafdb39ecfb4cd1acd87a25db0c092cbe0",
+  "prior_integration_receipt_sha256": "0cd31f18a6c0b08fbcbb8feca0c8384defe015293b1681ef8769ad474e0b7efb",
+  "prior_paper_files": {
+    "Manuscript_Revision014.docx": {
+      "bytes": 3902467,
+      "sha256": "65adc85d3c05f69a1a85902eb331a1f1703d36da8ac90c3b41f8fac047c7bd50"
+    },
+    "Manuscript_Revision014.pdf": {
+      "bytes": 3441975,
+      "sha256": "e1b01804caa36f73831866f4e80f9435ae7b4f7ae9830a643645d1d532b9a9e1"
+    },
+    "Supplementary_Information_Revision014.docx": {
+      "bytes": 9338217,
+      "sha256": "6ead0ca65388d1550391f48451aeb2566e8b3689a7c43a56ec90da3930a2c89c"
+    },
+    "Supplementary_Information_Revision014.pdf": {
+      "bytes": 6095102,
+      "sha256": "0ccb0b6deba08c6e166f0a17fb7903860dc86749de74fbef0f6767d518f44198"
+    }
+  },
+  "prior_revisions_unchanged": true,
+  "raw_archives_rescanned": false,
+  "readme_unchanged": true,
+  "reason": "Restore bold formatting in section headings; scientific method and results unchanged.",
+  "refresh_script_sha256": "af39c7477ea9854cb46493740c56cf05c57352358028d34e26d95b2c299a21af",
+  "remote_upload_performed": false,
+  "revision": "Revision014",
+  "scientific_method_revision": "Revision012",
+  "scientific_source_bytes_changed": false,
+  "scope": "Formatting refresh of the four current papers and their editorial records only.",
+  "source_snapshot_files_verified": 3081,
+  "valid": true
+}

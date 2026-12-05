@@ -1,0 +1,149 @@
+{
+  "archives": [
+    {
+      "bytes": 132424067,
+      "filename": "portable_scientific_release002.zip",
+      "parts": [
+        {
+          "bytes": 132424067,
+          "filename": "portable_scientific_release002.zip",
+          "sha256": "705b1b44d900da2b6050dc6dd08499fa8830ec852cc1ad37757ab5bbfcf5d0e6"
+        }
+      ],
+      "sha256": "705b1b44d900da2b6050dc6dd08499fa8830ec852cc1ad37757ab5bbfcf5d0e6"
+    },
+    {
+      "bytes": 2748766275,
+      "filename": "complete_original_journals001.zip",
+      "parts": [
+        {
+          "bytes": 1073741824,
+          "filename": "complete_original_journals001.zip.part001",
+          "sha256": "e1d670b47301467cc02ed1c2234e758b0e8734a2dd38a040f6510b9ebe748835"
+        },
+        {
+          "bytes": 1073741824,
+          "filename": "complete_original_journals001.zip.part002",
+          "sha256": "a62a8cb607d568e5ece9e3c7765848d67177efc35d91b2f874eafd854d14e9ad"
+        },
+        {
+          "bytes": 601282627,
+          "filename": "complete_original_journals001.zip.part003",
+          "sha256": "4bcfa893a108349fd664572dd4dc2a1838a7fca5d52ca5a459f3e03b7609676b"
+        }
+      ],
+      "sha256": "4c1f8009d84af1cf37fc05fc2ac3b6bcec2c6ad4d4b808f3ec18a73479610228"
+    },
+    {
+      "bytes": 190111296,
+      "filename": "portable_review_extension002.zip",
+      "parts": [
+        {
+          "bytes": 190111296,
+          "filename": "portable_review_extension002.zip",
+          "sha256": "d328d6040fee626849fe0b15235fd0986a9fcbcb8df79f60798347ead037f8ac"
+        }
+      ],
+      "sha256": "d328d6040fee626849fe0b15235fd0986a9fcbcb8df79f60798347ead037f8ac"
+    },
+    {
+      "bytes": 1366862296,
+      "filename": "complete_review_journals001.zip",
+      "parts": [
+        {
+          "bytes": 1366862296,
+          "filename": "complete_review_journals001.zip",
+          "sha256": "7afc88e4db48bfd6f2fecc6157cd6b764c8f4410a4dee6b1881985ed36d574e5"
+        }
+      ],
+      "sha256": "7afc88e4db48bfd6f2fecc6157cd6b764c8f4410a4dee6b1881985ed36d574e5"
+    },
+    {
+      "bytes": 136434975,
+      "filename": "supporting_source_inputs001.zip",
+      "parts": [
+        {
+          "bytes": 136434975,
+          "filename": "supporting_source_inputs001.zip",
+          "sha256": "c2d181fd74d39e32e373dcba97b1af0599a280f5bd657cc6b1cc7bbe9bd87529"
+        }
+      ],
+      "sha256": "c2d181fd74d39e32e373dcba97b1af0599a280f5bd657cc6b1cc7bbe9bd87529"
+    },
+    {
+      "bytes": 6101111483,
+      "filename": "complete_supporting_journals001.zip",
+      "parts": [
+        {
+          "bytes": 1073741824,
+          "filename": "complete_supporting_journals001.zip.part001",
+          "sha256": "9ff9a2527718f5ad4bef4f6c38f4e02ba579e4ef19b682cd23f0cb9415935464"
+        },
+        {
+          "bytes": 1073741824,
+          "filename": "complete_supporting_journals001.zip.part002",
+          "sha256": "6e4449e179de75967baac1d5d7233126220adbcdcd02efc78061a2084086204c"
+        },
+        {
+          "bytes": 1073741824,
+          "filename": "complete_supporting_journals001.zip.part003",
+          "sha256": "244e6582ff1bce7b0eaa10b1a4640da2fbf0e3e02c7db0966212debb051bf541"
+        },
+        {
+          "bytes": 1073741824,
+          "filename": "complete_supporting_journals001.zip.part004",
+          "sha256": "2bbad7a21d84be9e64343f640fb1368ee67c2808217e7b960962726af6128787"
+        },
+        {
+          "bytes": 1073741824,
+          "filename": "complete_supporting_journals001.zip.part005",
+          "sha256": "14486446fa134a6fa0ec9b0e0a5961337548faa4770c1fca97bf777cbc1ccc65"
+        },
+        {
+          "bytes": 732402363,
+          "filename": "complete_supporting_journals001.zip.part006",
+          "sha256": "65eb8aa15919fc1dbc53e20fe043054fcaa0064b53548295158396487fbc531c"
+        }
+      ],
+      "sha256": "5032811ab1776e1d9c400205054eeb157d8005ab592e60483cd1cc0cbb991660"
+    },
+    {
+      "bytes": 684562286,
+      "filename": "diagnostic_complete001.zip",
+      "parts": [
+        {
+          "bytes": 684562286,
+          "filename": "diagnostic_complete001.zip",
+          "sha256": "96c24f8106383fde291fa1a64ad118201ad5fe46628d9434ef573d97d4b091d2"
+        }
+      ],
+      "sha256": "96c24f8106383fde291fa1a64ad118201ad5fe46628d9434ef573d97d4b091d2"
+    },
+    {
+      "bytes": 396860827,
+      "filename": "search_limits_original_journals001.zip",
+      "parts": [
+        {
+          "bytes": 396860827,
+          "filename": "search_limits_original_journals001.zip",
+          "sha256": "de7ba383260bd05faac6e814196673954eaf32fb9d2dad4cfb24431d7f8fc9aa"
+        }
+      ],
+      "sha256": "de7ba383260bd05faac6e814196673954eaf32fb9d2dad4cfb24431d7f8fc9aa"
+    },
+    {
+      "bytes": 512960750,
+      "filename": "optimize_once_original_journals001.zip",
+      "parts": [
+        {
+          "bytes": 512960750,
+          "filename": "optimize_once_original_journals001.zip",
+          "sha256": "f34f65d9c64ff713cc5452890852c16bf1e6ecd802679cd69a606383b5a4dd6c"
+        }
+      ],
+      "sha256": "f34f65d9c64ff713cc5452890852c16bf1e6ecd802679cd69a606383b5a4dd6c"
+    }
+  ],
+  "maximum_asset_bytes": 1366862296,
+  "public_upload_performed": false
+}

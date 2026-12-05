@@ -1,0 +1,20 @@
+{
+  "valid": true,
+  "excluded_from_all_scientific_comparisons": true,
+  "purpose": "Fresh native execution of an existing input solely to validate copied optimizer/simulator access from the standalone repository. This is not a new independent case or a timing-ranking replication.",
+  "original_workspace_reads_denied": true,
+  "cpu_affinity": [
+    0
+  ],
+  "numerical_threads": 1,
+  "command": "taskset -c 0 env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python -I research.py --deny-original native review_controls --job 1 --output work/portability_native001/receipt.json --journal work/portability_native001/journal.json.gz",
+  "timing_window": "Executed after both new scientific campaigns ended and before heavy audit/analysis resumed.",
+  "source_campaign": "review_controls",
+  "source_job": 1,
+  "native_performance_remeasured": true,
+  "original_scientific_source_modified": false,
+  "files": {
+    "receipt.json": "6bac0d5be075df4cf6717e8006e85e3456f313832543b6f7480c8f2554362a25",
+    "journal.json.gz": "d928b8ffb1cf92876fc0ae842a0e0f526836500973fe8e4be3ef4b3bbfd12622"
+  }
+}

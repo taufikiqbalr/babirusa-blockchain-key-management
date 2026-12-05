@@ -1,0 +1,60 @@
+{
+  "bytes": 821657852,
+  "current_manuscript": "Revision014",
+  "files": 6072,
+  "git_commit_created": false,
+  "largest_files": [
+    {
+      "bytes": 40544131,
+      "path": "snapshots/supporting/files/home/taufik/abobft_hierarchical/revisions/architecture_neighborhood_20261114/validation001/report001/operators.csv"
+    },
+    {
+      "bytes": 20892419,
+      "path": "snapshots/supporting/files/mnt/hdd/taufik_abobft_family_efficiency_20261103/validation001/report001/action_efficiency.csv"
+    },
+    {
+      "bytes": 18741943,
+      "path": "snapshots/honing_guidance/files/mnt/hdd/taufik_abobft_honing_guidance_20261103/plan.json"
+    },
+    {
+      "bytes": 18741943,
+      "path": "snapshots/honing_guidance/files/mnt/hdd/taufik_abobft_honing_guidance_20261103/validation001/plan.json"
+    },
+    {
+      "bytes": 9338206,
+      "path": "docs/paper/Supplementary_Information_Revision014.docx"
+    },
+    {
+      "bytes": 9337281,
+      "path": "docs/paper/Supplementary_Information_Revision013.docx"
+    },
+    {
+      "bytes": 9335699,
+      "path": "docs/paper/Supplementary_Information_Revision012.docx"
+    },
+    {
+      "bytes": 7030233,
+      "path": "snapshots/historical/files/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/stress001/future/010.json.gz"
+    },
+    {
+      "bytes": 6471880,
+      "path": "snapshots/historical/files/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/stress001/future/011.json.gz"
+    },
+    {
+      "bytes": 6095258,
+      "path": "docs/paper/Supplementary_Information_Revision014.pdf"
+    },
+    {
+      "bytes": 6073233,
+      "path": "docs/paper/Supplementary_Information_Revision013.pdf"
+    },
+    {
+      "bytes": 6053750,
+      "path": "docs/paper/Supplementary_Information_Revision012.pdf"
+    }
+  ],
+  "over_100_MiB": [],
+  "over_50_MiB": [],
+  "public_remote_configured": false,
+  "scope": "Git-candidate files before the inventory and manifest themselves; excludes ignored full archives, assets and work output."
+}

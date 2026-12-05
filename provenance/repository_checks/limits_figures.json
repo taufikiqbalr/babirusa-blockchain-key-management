@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "analysis_receipt_sha256": "15f40db4bb6534e987a39a9bd42dd836313d38bb2880fe9bbddc114d62173a95",
+  "source_sha256": "00f7ecccc116e42ff7f62376c8bb04cd793d94c23876209579147d6e2bab639a",
+  "outputs": {
+    "CAPTIONS.md": "f7b2947662ea2a380873d518c5772f86df334d8a3e0cbe435c34e6703d71eeed",
+    "search_limits_quality_and_service.pdf": "81a21d67ebcd8e37ca35bbd767e212245b2f7ea6f8d81284bf63819dd0319f63",
+    "cooperation_exposure_by_limit.png": "c05982ab6c5346b28afa40693ee43dbbc017d78c9faa4c6cc66882d013e68eb0",
+    "search_limits_quality_and_service.png": "4af571ce656b871983ec8a599d120a027a4b1f5393d9bc3b49588be57310dc61",
+    "cooperation_exposure_by_limit.pdf": "7c539abc7cf7d28a7a4b11115fb0e0e61bb29139978f86e20f801c78506cf0bf"
+  }
+}

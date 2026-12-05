@@ -1,0 +1,14 @@
+{
+  "all_released_statistics_reproduced": true,
+  "case_table_sha256": "17d3ea5699729d6c892fdc9b2ad1b51a26b68de3d37872b1d61f6862b0cdc933",
+  "cases": 48,
+  "comparison_rows": 16,
+  "native_performance_remeasured": false,
+  "output": "/mnt/hdd/cooperation_portability_revision017/work/statistics_confirmation",
+  "raw_journal_reextraction": false,
+  "runs": 432,
+  "source_formulas_unchanged": true,
+  "study": "isolation_confirmation001",
+  "summary_rows": 153,
+  "valid": true
+}

@@ -1,0 +1,22 @@
+{
+  "files": {
+    "Manuscript_Revision012.docx": {
+      "bytes": 3899326,
+      "sha256": "848eac341f424cfb218259cdc487e1e901a84b969b8cbc535e3cdbce6a20eabb"
+    },
+    "Manuscript_Revision012.pdf": {
+      "bytes": 3399162,
+      "sha256": "9a211547e991c90105f3fb72d5c5647d6f6b5677646c52ca9b05db017f0c0ad8"
+    },
+    "Supplementary_Information_Revision012.docx": {
+      "bytes": 9335699,
+      "sha256": "98894d319d865294c83037520c531481739658ab967a15d313594311b5ce2e97"
+    },
+    "Supplementary_Information_Revision012.pdf": {
+      "bytes": 6053750,
+      "sha256": "888d5e82ed8dc30a6634f5eb1981e2e66155fda61aa1b95621576c08c4113427"
+    }
+  },
+  "journal_publication_claimed": false,
+  "revision": "Revision012"
+}

@@ -1,0 +1,40 @@
+{
+  "assigned_run_indices": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    11
+  ],
+  "campaign": "review_controls",
+  "checked_cells": 384,
+  "complete_campaign": false,
+  "examples_only": true,
+  "filesystem_hooks": [
+    "guard resolved by complete manifest verification",
+    "read",
+    "sha"
+  ],
+  "manifest_sha256": "760b7ee95379c40c01b1ee90a0a4980165a9177e9fd19433ac24fd1c6ab65903",
+  "native_performance_remeasured": false,
+  "original_metric_function": "review_study.metrics",
+  "output_sha256": "cc03b7cb617aa84c1f43569a92889d181573071e3e57f5e3e30bd8f7c39fa38c",
+  "raw_hashes": {
+    "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/runs/00000.json.gz": "ffeb913b05caefd37b76a1dee76d51132951eb8bc4fc93ccb32c51b6be9291bb",
+    "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/runs/00001.json.gz": "1fb8b371790f9e6f3a47ec457fd1261150df88e80d85b7a52085eabe6005b728",
+    "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/runs/00002.json.gz": "68700b0fb93c133ed544635dcc9facc9a4fd5d25b20692d2c8cb493a6833a6aa",
+    "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/runs/00003.json.gz": "c4cdf73f4f44d02aac629c30998cd8564c93fa4a349495b29e0cfce497fafa87",
+    "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/runs/00006.json.gz": "f83cc4591520415351532b24667acfae3d1c58abca2ba93cd2589a086f761d43",
+    "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/runs/00007.json.gz": "a60043564f218339429a4b7ff76378e1ae815674de078ccc8c86379fa25865c6",
+    "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/runs/00008.json.gz": "4ff59711e39ae6aff8a76c4d4ccfd198b670c20de47956b9462680a2061d6cbc",
+    "/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/runs/00011.json.gz": "c782dfddda7aa729af48ca99b9da0ce8877bbfd3301e9b4b7170b93ae56e26db"
+  },
+  "rows": 8,
+  "scientific_source_changed": false,
+  "script_sha256": "78e2fbacc92369498dc035b795c7b1484a06428f2e879320c8245ab0a7f26277",
+  "simulator_executed": false,
+  "valid": true
+}

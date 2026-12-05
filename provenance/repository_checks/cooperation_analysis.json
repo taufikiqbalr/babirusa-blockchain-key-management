@@ -1,0 +1,38 @@
+{
+  "adapter_sha256": "8ba7421f2e2b3032a9f1d53074c6d77e3ad13dc206fc95c303a8d1c213a7a381",
+  "analysis_index_sha256": "87340c6c56c7bd3c0caa352987609ddd742487e8eaef547cefb5ffba31d16f3b",
+  "campaign": "cooperation_validation",
+  "compared_cells": 15288,
+  "loaded_copied_modules": {
+    "report": "files/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/analysis/report.py",
+    "sequence_metrics": "files/home/taufik/abobft_hierarchical/revisions/coherent_cooperation_20261124/analysis/sequence_metrics.py"
+  },
+  "manifest_sha256": "0aa2e1daf5e0fbf3b2e0248e9f0179b210fbb483f0ca6ec8a56f11629e7d6ebd",
+  "native_performance_remeasured": false,
+  "original_journals_reprocessed": false,
+  "original_scientific_bytes_changed": false,
+  "outputs": {
+    "comparisons.csv": "bf305b41293d7513a4c6347927d08cbf9665328d3f327cec5e40e85a16b34acb",
+    "paired_endpoints.csv": "bd4dbdfec8eca26353034a2847e07016977f0df217636696debccf01feed5eb9",
+    "summary.csv": "a8aba320ca3ed1e8de343f1163f68e1c9c6b8083378e0feaab14a31fc0deea01"
+  },
+  "scope": "Reanalysis of complete archived case tables using unchanged original report functions; not a new simulation or independent replication.",
+  "tables": {
+    "comparisons.csv": {
+      "checked_cells": 504,
+      "expected_sha256": "bf305b41293d7513a4c6347927d08cbf9665328d3f327cec5e40e85a16b34acb",
+      "rows": 21
+    },
+    "paired_endpoints.csv": {
+      "checked_cells": 12096,
+      "expected_sha256": "bd4dbdfec8eca26353034a2847e07016977f0df217636696debccf01feed5eb9",
+      "rows": 1008
+    },
+    "summary.csv": {
+      "checked_cells": 2688,
+      "expected_sha256": "a8aba320ca3ed1e8de343f1163f68e1c9c6b8083378e0feaab14a31fc0deea01",
+      "rows": 224
+    }
+  },
+  "valid": true
+}

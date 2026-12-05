@@ -1,0 +1,20 @@
+{
+  "adapter_unit_tests": 6,
+  "analysis_scope": "Saved case data; does not replace original raw-journal audits or establish predictive validity",
+  "campaigns": 7,
+  "denied_read_roots": [
+    "/home/taufik/abobft_hierarchical",
+    "/home/taufik/li_babirusa_bft",
+    "/mnt/hdd"
+  ],
+  "full_raw_cohort_reextraction_repeated": false,
+  "mismatches": 0,
+  "native_experiments_conducted": false,
+  "published_cells": 52042,
+  "raw_metric_example_cells": 1384,
+  "raw_metric_example_groups": 3,
+  "raw_metric_example_rows": 33,
+  "report_functions": "Unchanged archived implementations",
+  "scientific_sources_modified": false,
+  "valid": true
+}

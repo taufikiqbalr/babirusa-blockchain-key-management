@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "completed_utc": "2026-11-30T23:07:57.874900+00:00",
+  "integrity": {
+    "status": "PASS",
+    "verified_files": 56,
+    "manifest_sha256": "1878741c13766acb277198aeef59723838332e29e569ab6e77aaf2cbb87a6026",
+    "primary_results": "results/validation002"
+  },
+  "commands": [
+    {
+      "command": [
+        "/home/taufik/taufik-py312/bin/python3.12",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--junitxml=/tmp/li_lifecycle_relocated_i58itz0y/smoke001/unit_tests.xml",
+        "/tmp/li_lifecycle_relocated_i58itz0y/li_lifecycle_research/tests"
+      ],
+      "exit_code": 0,
+      "log": "command_1.log"
+    },
+    {
+      "command": [
+        "/home/taufik/taufik-py312/bin/python3.12",
+        "-I",
+        "/tmp/li_lifecycle_relocated_i58itz0y/li_lifecycle_research/analysis/report.py",
+        "/tmp/li_lifecycle_relocated_i58itz0y/smoke001/validation002"
+      ],
+      "exit_code": 0,
+      "log": "command_2.log"
+    },
+    {
+      "command": [
+        "/home/taufik/taufik-py312/bin/python3.12",
+        "-I",
+        "/tmp/li_lifecycle_relocated_i58itz0y/li_lifecycle_research/analysis/independent_audit.py",
+        "--output",
+        "/tmp/li_lifecycle_relocated_i58itz0y/smoke001/independent_data_audit.json",
+        "validation001",
+        "validation002"
+      ],
+      "exit_code": 0,
+      "log": "command_3.log"
+    }
+  ],
+  "scope": "Bundled source unit tests, saved raw-table reconstruction and independent public-data audit; no fresh performance experiment.",
+  "archive_sha256": "79e6ac19d1fb0ff129a78ad0d358642d16980e31516f7f1d05fd0679954638fd",
+  "relocated_bundle": "/tmp/li_lifecycle_relocated_i58itz0y/li_lifecycle_research",
+  "relocation_driver_log": "/tmp/li_lifecycle_relocated_i58itz0y/relocation_driver.log",
+  "evidence": [
+    {
+      "path": "portable_smoke_evidence/command_1.log",
+      "sha256": "4f762d12b9aae7292a76caff8b58c2158bc8af8c32c54a5253283bbb050dc73a",
+      "bytes": 99
+    },
+    {
+      "path": "portable_smoke_evidence/command_2.log",
+      "sha256": "f161d49cdff2cadbd2cd58091719fecb0a5a0dafb331bcced2b5d3b9ac15ea63",
+      "bytes": 62
+    },
+    {
+      "path": "portable_smoke_evidence/command_3.log",
+      "sha256": "6133436cdc03524b5bfa16a37cb55d341c163ce0b53887a3c55e9d4abd3b193d",
+      "bytes": 2050
+    },
+    {
+      "path": "portable_smoke_evidence/unit_tests.xml",
+      "sha256": "48b775aca5b45d3c020d25f70ebe64d25f7e302cd4fddd6b699ae95620412a60",
+      "bytes": 4980
+    },
+    {
+      "path": "portable_smoke_evidence/independent_data_audit.json",
+      "sha256": "47f2eb92fd5a16666bb9fd47d1564f682e72be34319a83b81b903791b222f2e8",
+      "bytes": 24546
+    },
+    {
+      "path": "portable_smoke_evidence/receipt.json",
+      "sha256": "9155e57fd001d49fa7bff15d3448b4cf0ce49163125169f16f7b4bda5b1c3472",
+      "bytes": 1565
+    }
+  ]
+}

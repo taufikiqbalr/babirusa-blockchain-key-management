@@ -1,0 +1,14 @@
+{
+  "all_released_statistics_reproduced": true,
+  "case_table_sha256": "099ac7d2fca523a9ca0e93e79e3b44a86b7d7d9a7a0bc09e2cf272ea6233567c",
+  "cases": 24,
+  "comparison_rows": 18,
+  "native_performance_remeasured": false,
+  "output": "/mnt/hdd/cooperation_portability_revision017/work/statistics_development_two",
+  "raw_journal_reextraction": false,
+  "runs": 240,
+  "source_formulas_unchanged": true,
+  "study": "isolation_development001",
+  "summary_rows": 170,
+  "valid": true
+}

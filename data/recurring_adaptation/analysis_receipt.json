@@ -1,0 +1,27 @@
+{
+  "valid": true,
+  "kind": "adaptation",
+  "case_units": "Independent public network cases; no decision/event pseudoreplication",
+  "inputs": {
+    "/home/taufik/babirusa_architecture_research/studies/optimize_once/files/home/taufik/abobft_hierarchical/revisions/adaptation_controls_20261129/adaptation001/plan.json": "51d3eb23250cea541cfa55ac36354c49ec9d3744e31bedc4eed6ce79f70be9a1",
+    "/home/taufik/babirusa_architecture_research/studies/optimize_once/files/home/taufik/abobft_hierarchical/revisions/adaptation_controls_20261129/adaptation001/terminal.json": "8144e76cbbf2e458d6523d64ba5a9600d3f42a368e5c6b237033467484fad70a",
+    "/home/taufik/babirusa_architecture_research/studies/optimize_once/files/home/taufik/abobft_hierarchical/revisions/adaptation_controls_20261129/adaptation001/audit.json": "19a5330b03f3feb2e2e560a773a5156f42ee1a81ad2e118121660fdf892f7bf7",
+    "/home/taufik/babirusa_architecture_research/studies/optimize_once/files/home/taufik/abobft_hierarchical/revisions/adaptation_controls_20261129/adaptation001/metrics.csv": "ed08dc8efe33af1ae234a94ca29d03047586f9dc06fcd5133863d0ff4908d219",
+    "/home/taufik/babirusa_architecture_research/studies/optimize_once/files/home/taufik/abobft_hierarchical/revisions/adaptation_controls_20261129/adaptation001/metrics_receipt.json": "f0a19492cc2cd5e415d5e7c06bc21894b0627a8d01ef6993bc72542f2e2f2cef"
+  },
+  "analysis_source_sha256": "d30af98dbf3063a164dcb332facceea8b2029be58da2cc36d368bd0fa1acd455",
+  "analysis_plan_sha256": "e16a4ec557bfd5f51b1ec3bc9ab6f3675f6fd5537d775881a47c7c0e2d7af3e2",
+  "output_sha256": {
+    "descriptive_contrasts.csv": "1e39d6353c52254a9a3cc51d331307bb8c145c481f2f42dd9b852af3a9363e00",
+    "means.csv": "77981ec90214f5b3c221072fcdeedf180ba0f0ade7feb4533f0801b7e014c035",
+    "comparisons.csv": "0df9484f1e5b0bf0fec01058ae46e7792362335a6d6559504b3c3feadd7d3187",
+    "operator_exposure.csv": "c049566536d969ff3f1677b7124ae1eccfe3c4e996d286c74c37e79aaeca8123"
+  },
+  "run_rows": 480,
+  "prefix_case_table_contract": {
+    "valid": true,
+    "paired_initial_prefixes": 192,
+    "scope": "Case-table equality; complete original-record prefix and transition checks belong to the raw audit."
+  },
+  "scope": "Case-level analysis of frozen outcomes. Initial-only branches reuse the measured initial decision; no extra native timing replication is implied."
+}

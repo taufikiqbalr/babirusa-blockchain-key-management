@@ -1,0 +1,118 @@
+{
+  "scope": "Complete audited review-completion campaigns; all cases and methods retained; no new inference.",
+  "figures": [
+    {
+      "stem": "Fig10_architecture_controls",
+      "caption": "Additional architecture controls in 48 fresh paired cases. Points show Babirusa’s mean advantage over each stated comparator and bars are pointwise 95% stratified t intervals. Positive values favor Babirusa. Panel (a) uses comparator minus Babirusa capped global latency; panels (b) and (c) use Babirusa minus comparator objective reduction. Filled points and asterisks indicate Holm-adjusted p < 0.05 within the declared five-service or six-search comparison family; significant negative effects favor the comparator. The static architecture has no search endpoint. All eleven declared contrasts are shown. All objective function evaluations include initialization, local refinement and unsuccessful evaluations",
+      "outputs": {
+        "png": {
+          "path": "assets/Fig10_architecture_controls.png",
+          "sha256": "e7f55edcc6fd1e24384aefb60889965fc0a62c3f80f5713278cb0066eda2c576"
+        },
+        "pdf": {
+          "path": "assets/Fig10_architecture_controls.pdf",
+          "sha256": "35e52b69575569cd733d290b32efc500d954e2111c0ffc364f570f641bc40b37"
+        },
+        "svg": {
+          "path": "assets/Fig10_architecture_controls.svg",
+          "sha256": "0ed17ed982a1f666907a8f4f44d84f94edd5a10d1047793b2aad2c4c052cd066"
+        },
+        "eps": {
+          "path": "assets/Fig10_architecture_controls.eps",
+          "sha256": "ca5ac3ec873bf005b6ad4de0ca29c58faa62267e5f24c4c57ebd6a24ab3df782"
+        }
+      },
+      "width_inches": 6.26,
+      "height_inches": 6.8,
+      "minimum_font_pt": 8.2,
+      "sources": [
+        {
+          "path": "/home/taufik/babirusa_architecture_research/snapshots/controls/files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/analysis001/comparisons.csv",
+          "sha256": "bf02da2e27f8d3324f571fcefc661472145446fe9b11191c06278b9ace91e85f"
+        },
+        {
+          "path": "/home/taufik/babirusa_architecture_research/snapshots/controls/files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/controls001/analysis001/analysis_receipt.json",
+          "sha256": "24f445fb9508736c89f078d6fa7e0faae8f2eae6293dc0c7cd60680e44225e4c"
+        }
+      ]
+    },
+    {
+      "stem": "FigS17_parameter_sensitivity",
+      "caption": "One-factor sensitivity across 24 independent paired cases for every method and condition. Panels (a–c) show mean capped global latency; panels (d–f) show each method’s paired change from its nominal condition, with pointwise 95% stratified t intervals. Positive changes increase latency. The nominal condition uses a resource coefficient of 0.5 ms/unit, 256 keys/site and equal realized and forecast handover duration; its same results are reused as the center of all three panels. State inventory changes both prediction and execution. The handover ratio changes actual duration alone. Points are equally spaced categorical settings, and connecting segments aid reading without estimating intermediate conditions. These are descriptive sensitivity results, not additional superiority tests",
+      "outputs": {
+        "png": {
+          "path": "assets/FigS17_parameter_sensitivity.png",
+          "sha256": "9ffe7d1e79ddfbfdbe79be9e77ca01774f6cc184fd983776bd20dc5c742b85ec"
+        },
+        "pdf": {
+          "path": "assets/FigS17_parameter_sensitivity.pdf",
+          "sha256": "52798fd2024666292048cdd36bb4086ea4ffc6454d97c4d338ace71dafb94439"
+        },
+        "svg": {
+          "path": "assets/FigS17_parameter_sensitivity.svg",
+          "sha256": "2f26536e198da00039ef3bf7fda41ff19fef8e476fd6d67bf3d2973e8ef4027b"
+        },
+        "eps": {
+          "path": "assets/FigS17_parameter_sensitivity.eps",
+          "sha256": "6536f434e0f5d19be51c37cd3bbe416f3f8bf95c12c14277b360da64ba8f7421"
+        }
+      },
+      "width_inches": 6.26,
+      "height_inches": 5.9,
+      "minimum_font_pt": 8.2,
+      "sources": [
+        {
+          "path": "/home/taufik/babirusa_architecture_research/snapshots/controls/files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/sensitivity001/analysis001/means.csv",
+          "sha256": "2c0a49fb3a97beaad3cca0ab433a4aa52456b5aa40f3e191208b966b327ccde9"
+        },
+        {
+          "path": "/home/taufik/babirusa_architecture_research/snapshots/controls/files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/sensitivity001/analysis001/sensitivity_changes.csv",
+          "sha256": "7b8b1ab5e48bb457a0cc7dc439c20f1c351bb755ff9ba84d1fb9e929b568b55f"
+        },
+        {
+          "path": "/home/taufik/babirusa_architecture_research/snapshots/controls/files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/sensitivity001/analysis001/analysis_receipt.json",
+          "sha256": "b313c173d5f909a84488967b51caafaf06b28adad5a0564d37b4bd28b2908e9f"
+        }
+      ]
+    },
+    {
+      "stem": "FigS18_native_timing_variation",
+      "caption": "Fresh native timing variation for 12 independent cases, each run five times per method with the same workload and optimizer seed. Every point is one case’s within-case statistic across its five retained repetitions; short horizontal lines show the mean of the 12 case statistics. Panels (a) and (b) report the sample standard deviation divided by mean selection time, expressed as a percentage, separately for CPU consumption and elapsed time. These clocks describe the same selection work and are not additive. Panel (c) reports maximum minus minimum capped global latency across the five repetitions. Horizontal offsets separate cases and have no quantitative meaning. Repetitions are dependent measurements, not 60 independent cases; no significance tests are inferred from these plots",
+      "outputs": {
+        "png": {
+          "path": "assets/FigS18_native_timing_variation.png",
+          "sha256": "0dbf33e71bf7a9250315c29967c8e186bd1d179ca17bdfea7feaf8929f24a7ce"
+        },
+        "pdf": {
+          "path": "assets/FigS18_native_timing_variation.pdf",
+          "sha256": "352bc1493175c4ec1e33e4e888011efeaf6bcdb3112b0c9a72c519915421933d"
+        },
+        "svg": {
+          "path": "assets/FigS18_native_timing_variation.svg",
+          "sha256": "260688911f57f99816e463388c289c6e1531faadba0183a975bd77097c1c7efb"
+        },
+        "eps": {
+          "path": "assets/FigS18_native_timing_variation.eps",
+          "sha256": "ead3bc47fed9ef8f9ab94f0e883d0d3a346633c01619306eee6385d3f7d7e4fd"
+        }
+      },
+      "width_inches": 6.26,
+      "height_inches": 6.4,
+      "minimum_font_pt": 8.2,
+      "sources": [
+        {
+          "path": "/home/taufik/babirusa_architecture_research/snapshots/controls/files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/timing001/analysis001/timing_variation.csv",
+          "sha256": "ae1d882d3de225235b6e7e74d86dc914d18e17ca39ca14ea184cd096319ccd2b"
+        },
+        {
+          "path": "/home/taufik/babirusa_architecture_research/snapshots/controls/files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/timing001/analysis001/timing_case_means.csv",
+          "sha256": "bcb3bc11ef313c2e0c86ec0de1865965ec0ead91a6564553e9c7163c077c5b0e"
+        },
+        {
+          "path": "/home/taufik/babirusa_architecture_research/snapshots/controls/files/home/taufik/abobft_hierarchical/revisions/review_completion_20261128/timing001/analysis001/analysis_receipt.json",
+          "sha256": "7f13a08cc77cdf20038d56dc79ba734ffa975197a458953ae6781a1b633450e1"
+        }
+      ]
+    }
+  ]
+}

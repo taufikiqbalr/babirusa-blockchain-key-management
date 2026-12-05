@@ -1,0 +1,151 @@
+condition,method,label,metric,mean,ci_low,ci_high,minimum,maximum,n,expected_cases,interval_status
+nominal,coherent_sequential,Babirusa,mean_global_latency_ms,688.1161492350652,673.8287862264909,707.2447418694297,575.2798467489105,1182.4659490374381,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,p95_global_latency_ms,1157.5711141582308,1113.1633550191352,1219.4046715494158,821.4949909189149,2800.2345076017027,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,mean_revocation_latency_ms,688.7894652309451,674.3913023465165,708.0021434200191,574.6468502842525,1190.4431077357826,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,p95_revocation_latency_ms,1159.8267578537996,1115.5590434789508,1219.83606120739,821.13638314333,2786.487807047335,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,completion_fraction,1.0,1.0,1.0,1.0,1.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,delivered_throughput_records_s,443.10546875,437.0858723958334,449.3217447916667,162.1875,899.5,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,elapsed_selection_ms,306.1181596368551,279.81670885061226,334.85176461289325,207.01691842079163,877.678352355957,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,cpu_selection_ms,306.09592299999207,279.7397179468616,335.4529841729195,207.0064199999906,877.6296149999835,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,drain_ms,93.41153021115615,40.56995922663212,154.85887862021755,0.0,1506.503705874362,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,handover_ms,152.46457072411832,112.74672024980309,194.37990917775986,58.73332694621936,752.4036075218821,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,reference_application_processing_ms,19106.05201640529,18845.878347647504,19371.564970647443,6993.284962499949,38785.10873999619,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,chain_order_service_ms,60857.25494667311,58424.93405528042,63319.99200012215,29462.25833643753,112103.37422190656,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,transmitted_bytes,43722498.25,43126894.13645833,44328821.52395833,16093548.0,88601871.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,installed_changes,1.3125,1.1666666666666667,1.458333333333333,1.0,3.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_sequential,Babirusa,mean_stale_acceptance_duration_ms,569.1507307500108,560.9202608539691,578.8531537286244,471.06186820760627,814.3308648552381,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,mean_global_latency_ms,678.3476014804381,671.8030984765128,685.453883878404,583.1472329444728,886.931654926671,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,p95_global_latency_ms,1119.1447895886447,1094.6644685405745,1144.9143592557768,847.534496433087,1717.3562098945476,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,mean_revocation_latency_ms,678.2373342481281,671.563088775363,685.1627141230882,583.3050627737894,885.8283473365291,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,p95_revocation_latency_ms,1118.8030555530406,1093.6773611366064,1144.7991486855751,853.7990497325227,1690.0448338701244,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,completion_fraction,1.0,1.0,1.0,1.0,1.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,delivered_throughput_records_s,443.10546875,437.0858723958334,449.3217447916667,162.1875,899.5,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,elapsed_selection_ms,282.5064858645201,263.68327007393043,302.7434451388816,208.32758712768555,482.8475031852722,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,cpu_selection_ms,282.48009597915274,263.84061249687244,302.55749778851134,208.3103270000429,482.8081729999976,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,drain_ms,65.67257443956612,31.387941811385648,102.65312560350465,0.0,483.95166575648,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,handover_ms,119.26339483814898,93.89786634688981,145.17370200565807,58.73332694621936,446.1364015578406,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,reference_application_processing_ms,19106.052016405294,18845.878347647504,19371.564970647447,6993.284962499938,38785.10873999622,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,chain_order_service_ms,62677.447220767295,60087.93247073675,65202.72702260538,24765.295237576058,113638.75069634986,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,transmitted_bytes,43742018.25,43148602.282291666,44346286.838541664,16293548.0,88757711.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,installed_changes,1.2291666666666667,1.125,1.3541666666666665,1.0,3.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,matched_local,Matched local search,mean_stale_acceptance_duration_ms,563.5765703296549,558.2764901086113,568.9586858063717,472.68722571819865,722.1127905115064,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,mean_global_latency_ms,678.4756917324644,670.229318594086,686.678808308848,574.5988321672443,845.0785084872507,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,p95_global_latency_ms,1172.9783858858564,1139.5369435314958,1206.9294530528741,821.4241223171275,1901.5615094592613,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,mean_revocation_latency_ms,678.4086442053023,670.0416940701243,686.6101649595842,574.051684435021,847.2060531886076,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,p95_revocation_latency_ms,1174.973608566568,1140.595442635773,1209.7887614477368,821.13638314333,1917.5894547597713,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,completion_fraction,1.0,1.0,1.0,1.0,1.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,delivered_throughput_records_s,443.10546875,437.0858723958334,449.3217447916667,162.1875,899.5,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,elapsed_selection_ms,302.76153666774434,279.16304083640375,331.508723120143,208.90514731407166,851.3576669692993,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,cpu_selection_ms,302.73250616668946,279.12246784481374,331.77511333126876,208.89312900000368,851.3456840001745,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,drain_ms,252.67848160364338,197.99226758143084,309.89661792407213,0.0,1434.2390238854605,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,handover_ms,202.1811133773916,185.9212906279818,219.4033892097949,57.69557753252309,870.1683033490913,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,reference_application_processing_ms,19106.052016405283,18845.878347647496,19371.564970647432,6993.28496249994,38785.10873999619,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,chain_order_service_ms,67556.63528680356,64515.52130784295,70827.85014375122,30349.80181710576,127557.6433361636,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,transmitted_bytes,43765691.583333336,43168357.447916664,44372709.75520833,16290988.0,88601871.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,installed_changes,1.6875,1.6041666666666663,1.770833333333333,1.0,3.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,greedy,Greedy selection,mean_stale_acceptance_duration_ms,560.5801663181848,554.6497706318588,566.529425422551,481.2988388026552,708.1247018303154,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,mean_global_latency_ms,693.7595525399089,679.5907535847945,713.3164659035201,592.7216672242376,1232.1591870053921,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,p95_global_latency_ms,1170.8805919247054,1127.1439995571575,1235.0395586387779,910.2943941412032,2861.8368715367396,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,mean_revocation_latency_ms,694.0513407098188,679.6243048711469,714.0784404608079,590.8976802754753,1243.9933260006583,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,p95_revocation_latency_ms,1167.879115933702,1123.9375592082042,1229.6144986322502,905.3298684098627,2829.2485142172227,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,completion_fraction,1.0,1.0,1.0,1.0,1.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,delivered_throughput_records_s,443.10546875,437.0858723958334,449.3217447916667,162.1875,899.5,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,elapsed_selection_ms,356.3713834732771,328.1828625594576,385.92319578950605,213.45795512199402,645.2120728492737,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,cpu_selection_ms,356.34115660417774,328.1497728187427,385.07987085002213,213.4492120000068,645.1975390000152,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,drain_ms,127.17277213192092,77.05293352830901,183.15404510987955,0.0,1080.4691940266948,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,handover_ms,190.0268441033305,152.2391007125362,227.46472630038954,54.22258887522353,917.5826224346771,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,reference_application_processing_ms,19106.05201640529,18845.878347647504,19371.56497064745,6993.284962499953,38785.108739996176,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,chain_order_service_ms,66257.98767913693,63701.24543887265,68858.92806758886,27893.368072722944,126224.110093817,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,transmitted_bytes,43727358.25,43133353.903124996,44330837.15416666,16022508.0,88596751.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,installed_changes,1.4583333333333333,1.3541666666666665,1.583333333333333,1.0,3.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,memetic_ga,Guided memetic GA,mean_stale_acceptance_duration_ms,571.5747291313888,564.5010455725518,580.0859530065013,470.02183644433387,825.123613688846,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,mean_global_latency_ms,703.6189845788252,694.99123228879,713.2124495296459,575.2798467489105,940.9590660846981,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,p95_global_latency_ms,1199.217473824922,1170.3619490406245,1231.021805068561,821.4949909189149,2135.5094217434707,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,mean_revocation_latency_ms,703.8027025035944,695.5501099598272,712.6690037134217,574.6468502842525,932.115281639789,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,p95_revocation_latency_ms,1199.0260577019124,1170.5042578104371,1229.9304118440855,821.13638314333,2142.536991790119,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,completion_fraction,1.0,1.0,1.0,1.0,1.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,delivered_throughput_records_s,443.10546875,437.0858723958334,449.3217447916667,162.1875,899.5,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,elapsed_selection_ms,308.54087012509507,289.5409685917199,328.194914821287,220.72214341163635,576.6483631134033,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,cpu_selection_ms,308.51303070831403,289.62793877185527,328.05280181978657,220.7127230000042,576.6264859999646,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,drain_ms,121.19055141516272,61.3876810176548,190.94743376275835,0.0,1409.5670554193166,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,handover_ms,164.6747543872569,126.94217002107268,207.77624009456633,53.10444175379928,948.8003126940886,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,reference_application_processing_ms,19106.052016405283,18845.8783476475,19371.564970647436,6993.284962499945,38785.10873999619,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,chain_order_service_ms,69987.68429498568,66476.14216543104,73764.22279950265,30030.258012948656,109308.06995426795,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,transmitted_bytes,43750498.25,43156528.119791664,44354504.739583336,16203308.0,88601871.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,installed_changes,1.3958333333333333,1.2708333333333333,1.5208333333333333,1.0,3.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,ga,Genetic algorithm,mean_stale_acceptance_duration_ms,579.9973172686573,573.0163180921664,587.2642493302872,480.346607328714,752.7057622908047,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,mean_global_latency_ms,695.1774652753053,683.0315229713835,708.5600221213382,597.4875725597583,1000.711020293722,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,p95_global_latency_ms,1189.2043247470783,1144.6186183125117,1241.4751963135022,878.5484777833335,2551.651206916975,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,mean_revocation_latency_ms,695.4147385770897,683.1500500530756,708.937058043116,600.749281230999,998.1836431093639,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,p95_revocation_latency_ms,1187.5811708960518,1143.270731360171,1238.9408927020177,863.2761922963691,2531.8069301658234,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,completion_fraction,1.0,1.0,1.0,1.0,1.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,delivered_throughput_records_s,443.10546875,437.0858723958334,449.3217447916667,162.1875,899.5,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,elapsed_selection_ms,330.24568739533424,308.4451731182635,352.81246918613715,240.93537211418152,566.8365800380707,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,cpu_selection_ms,330.2114677500004,308.3284850281146,352.71247215311524,240.91343599988613,566.8245259999821,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,drain_ms,206.86632252869808,109.23288018843263,328.1275742977718,0.0,2563.4596262071227,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,handover_ms,160.24656276415286,130.2810903060174,192.7714229634073,58.73332694621936,485.6710185017903,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,reference_application_processing_ms,19106.05201640529,18845.878347647496,19371.564970647447,6993.2849624999435,38785.10873999606,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,chain_order_service_ms,69014.55468125836,65743.42778762056,72311.35649758897,30739.900417749017,123298.41009698334,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,transmitted_bytes,43747698.25,43151003.884375,44356005.96770833,16288748.0,88603471.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,installed_changes,1.4791666666666667,1.3541666666666667,1.6041666666666665,1.0,3.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,pso,Particle swarm optimization,mean_stale_acceptance_duration_ms,569.5961556910532,563.2524215814707,575.6758298049257,487.6250022895606,718.7757238245323,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,mean_global_latency_ms,690.5631294342626,681.2998638947103,699.9895827223663,579.916154069415,872.3405194063383,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,p95_global_latency_ms,1156.0378653586863,1127.0798928330378,1185.7894878112074,838.6747782359125,1780.25199729033,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,mean_revocation_latency_ms,690.3829628473665,681.3372004140317,699.7820659486736,579.5269516854152,873.0646658280375,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,p95_revocation_latency_ms,1154.4905191626676,1126.1700596118774,1183.9643328250297,839.6317647742871,1759.013892206458,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,completion_fraction,1.0,1.0,1.0,1.0,1.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,delivered_throughput_records_s,443.10546875,437.0858723958334,449.3217447916667,162.1875,899.5,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,elapsed_selection_ms,374.24178543686867,340.77557268564897,409.2733431605001,239.0261254310608,750.3354070186615,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,cpu_selection_ms,374.21233697917233,340.7718387427002,408.9716237770947,239.01612000004388,750.3178609999595,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,drain_ms,192.65046366576735,138.0102356417819,246.71566238637448,0.0,874.2233446277169,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,handover_ms,192.9041404373394,154.13082080109265,233.70625647866157,58.73332694621936,673.9023444414856,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,reference_application_processing_ms,19106.052016405287,18845.878347647504,19371.564970647443,6993.284962499942,38785.108739996234,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,chain_order_service_ms,70803.60633828425,67242.34425213438,74505.8811846428,37149.32754784784,143763.2077486068,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,transmitted_bytes,43752684.916666664,43156587.782291666,44355353.4625,16270508.0,88602511.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,installed_changes,1.5416666666666667,1.4166666666666665,1.6666666666666667,1.0,3.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,gwo,Grey wolf optimization,mean_stale_acceptance_duration_ms,569.016224691508,562.4726158130583,576.2493663563314,485.9251553711915,719.4763511962883,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,mean_global_latency_ms,687.1700639061896,672.8127839232823,706.0876181137501,577.2567956466183,1178.7694441465164,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,p95_global_latency_ms,1153.1568808699565,1106.4794018595967,1215.9637672023098,822.7537796966499,2809.017773767133,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,mean_revocation_latency_ms,687.5830282804633,673.1372083872626,706.813004644663,577.7072189009632,1187.7349351271707,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,p95_revocation_latency_ms,1153.8908051933224,1106.694977782119,1215.4439873058532,821.695075692187,2802.3567251048044,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,completion_fraction,1.0,1.0,1.0,1.0,1.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,delivered_throughput_records_s,443.10546875,437.0858723958334,449.3217447916667,162.1875,899.5,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,elapsed_selection_ms,317.93187050521374,292.3767830188076,344.59402303074796,212.62888717651367,607.8010306358337,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,cpu_selection_ms,317.8997487916518,292.48424629372215,344.6053107301935,212.57738699991023,607.8431349998573,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,drain_ms,110.85455170428975,47.006101637637265,183.4221231359929,0.0,1505.8078481110715,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,handover_ms,149.87958705185895,109.82339557168949,192.30207311068784,58.73332694621936,752.4036075218821,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,reference_application_processing_ms,19106.05201640529,18845.878347647504,19371.564970647443,6993.284962499953,38785.10873999623,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,chain_order_service_ms,60733.46221260381,58232.21810200794,63263.672155331384,24697.63414871506,112103.37422190656,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,transmitted_bytes,43719891.583333336,43123617.240625,44326325.93229167,16021228.0,88601551.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,installed_changes,1.2916666666666667,1.1666666666666665,1.4374999999999998,1.0,3.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,coherent_local_control,Two-step local search,mean_stale_acceptance_duration_ms,568.7761750187908,560.6973652007755,578.1755526019639,471.0368526941609,807.6069939176926,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,mean_global_latency_ms,774.9914609364188,764.4807301472969,786.2205914377926,623.2138756110979,1084.7738212625966,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,p95_global_latency_ms,1352.9085341950265,1317.4018402396546,1389.0269820787541,943.7093351648509,2258.131125940854,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,mean_revocation_latency_ms,774.139429432356,763.1205095638074,786.0113531336948,621.8053743249377,1094.0537784943954,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,p95_revocation_latency_ms,1347.447970069258,1309.7659054402586,1385.7050100367194,930.739656803642,2244.7195958357297,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,completion_fraction,1.0,1.0,1.0,1.0,1.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,delivered_throughput_records_s,443.10546875,437.0858723958334,449.3217447916667,162.1875,899.5,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,elapsed_selection_ms,0.0,0.0,0.0,0.0,0.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,cpu_selection_ms,0.0,0.0,0.0,0.0,0.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,drain_ms,0.0,0.0,0.0,0.0,0.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,handover_ms,0.0,0.0,0.0,0.0,0.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,reference_application_processing_ms,19106.052016405283,18845.878347647493,19371.564970647432,6993.284962499933,38785.10873999615,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,chain_order_service_ms,64746.75744315785,63884.398598782805,65644.1940098195,42288.56577370116,104412.35410999761,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,transmitted_bytes,43719544.916666664,43125175.75416666,44322884.516666666,16155308.0,88574991.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,installed_changes,0.0,0.0,0.0,0.0,0.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,static_initial,Unchanged initial architecture,mean_stale_acceptance_duration_ms,621.4476423084078,613.3216617372915,629.8407826169957,482.2427414635233,854.7695408914358,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,mean_global_latency_ms,690.1101122200316,675.769663425376,709.0889952695338,575.2798467489105,1178.3153981285948,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,p95_global_latency_ms,1153.6516223295323,1106.9067992972614,1216.4638157897125,821.4949909189149,2809.017773767133,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,mean_revocation_latency_ms,690.4793408550571,676.0078494915975,709.5094042517569,574.6468502842525,1187.1911740333385,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,p95_revocation_latency_ms,1153.8951718582002,1106.5890710676683,1215.0426013072088,821.13638314333,2802.281449758957,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,completion_fraction,1.0,1.0,1.0,1.0,1.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,delivered_throughput_records_s,443.10546875,437.0858723958334,449.3217447916667,162.1875,899.5,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,elapsed_selection_ms,139.43380377689996,129.8010193027556,151.38700505370895,117.53641390800476,403.53645181655884,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,cpu_selection_ms,139.42745806250764,129.90978241771973,151.54966671667194,117.53376500000013,403.5211489999783,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,drain_ms,0.0,0.0,0.0,0.0,0.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,handover_ms,66.5132863201044,65.13271750274285,67.86463556615602,54.57457565651783,78.45261758417509,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,reference_application_processing_ms,19106.05201640529,18845.878347647504,19371.564970647447,6993.284962499953,38785.10873999618,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,chain_order_service_ms,61702.93750586552,59400.06330313918,64046.81129032769,25785.580931749693,112103.32323987389,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,transmitted_bytes,43725778.25,43130440.23125,44331691.59895833,16025388.0,88601871.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,installed_changes,1.0,1.0,1.0,1.0,1.0,48,48,pointwise_stratified_paired_percentile_bootstrap
+nominal,babirusa_once,Babirusa: optimize once,mean_stale_acceptance_duration_ms,571.0809759939921,563.1228474888873,580.4590355498623,472.38275107182835,807.1760255945588,48,48,pointwise_stratified_paired_percentile_bootstrap

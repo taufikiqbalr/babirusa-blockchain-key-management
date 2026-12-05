@@ -1,0 +1,11 @@
+{
+  "all_data_present": true,
+  "completed_runs": 684,
+  "files": 3501,
+  "manifest_sha256": "ddcc5e73c3b9dacca28286cc8a5e4b5a5c86b02498dc8d19890e093e902d20d2",
+  "mode": "complete",
+  "native_performance_remeasured": false,
+  "scientific_source_files": 91,
+  "total_bound_files": 3501,
+  "valid": true
+}

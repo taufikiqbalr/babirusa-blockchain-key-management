@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "completed_utc": "2026-11-30T23:07:57.874900+00:00",
+  "integrity": {
+    "status": "PASS",
+    "verified_files": 56,
+    "manifest_sha256": "1878741c13766acb277198aeef59723838332e29e569ab6e77aaf2cbb87a6026",
+    "primary_results": "results/validation002"
+  },
+  "commands": [
+    {
+      "command": [
+        "/home/taufik/taufik-py312/bin/python3.12",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--junitxml=/tmp/li_lifecycle_relocated_i58itz0y/smoke001/unit_tests.xml",
+        "/tmp/li_lifecycle_relocated_i58itz0y/li_lifecycle_research/tests"
+      ],
+      "exit_code": 0,
+      "log": "command_1.log"
+    },
+    {
+      "command": [
+        "/home/taufik/taufik-py312/bin/python3.12",
+        "-I",
+        "/tmp/li_lifecycle_relocated_i58itz0y/li_lifecycle_research/analysis/report.py",
+        "/tmp/li_lifecycle_relocated_i58itz0y/smoke001/validation002"
+      ],
+      "exit_code": 0,
+      "log": "command_2.log"
+    },
+    {
+      "command": [
+        "/home/taufik/taufik-py312/bin/python3.12",
+        "-I",
+        "/tmp/li_lifecycle_relocated_i58itz0y/li_lifecycle_research/analysis/independent_audit.py",
+        "--output",
+        "/tmp/li_lifecycle_relocated_i58itz0y/smoke001/independent_data_audit.json",
+        "validation001",
+        "validation002"
+      ],
+      "exit_code": 0,
+      "log": "command_3.log"
+    }
+  ],
+  "scope": "Bundled source unit tests, saved raw-table reconstruction and independent public-data audit; no fresh performance experiment."
+}

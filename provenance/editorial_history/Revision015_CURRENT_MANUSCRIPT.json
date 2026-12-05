@@ -1,0 +1,30 @@
+{
+  "application_extension": "extensions/li_lifecycle/README.md",
+  "application_extension_revision": "li_lifecycle_20261201",
+  "change_scope": "New title and separately tested Li-inspired public-key lifecycle application; Revision012 optimizer and all previous architecture comparisons unchanged.",
+  "editorial_integrity_receipt": "docs/application_revision015/PUBLICATION_CHECKS.json",
+  "editorial_review": "docs/application_revision015/EDITORIAL_SUMMARY.md",
+  "files": {
+    "Manuscript_Revision015.docx": {
+      "bytes": 3904967,
+      "sha256": "1d5076ee7b5328833c163863249e1be1a93816f00755c6aad303585718d23135"
+    },
+    "Manuscript_Revision015.pdf": {
+      "bytes": 3453381,
+      "sha256": "e803d0a65d0428ae6ba66e3059573585c03375329e6871e5e25567e09b291170"
+    },
+    "Supplementary_Information_Revision015.docx": {
+      "bytes": 9575042,
+      "sha256": "2de7fdf9397d58e315c95e89f99d3596708ebb1cdb38b63c20def51248467282"
+    },
+    "Supplementary_Information_Revision015.pdf": {
+      "bytes": 6404355,
+      "sha256": "2deb1ea33ff1bc1355750255ae3ade5d1a885aa45f5d58a9723d17bda4968614"
+    }
+  },
+  "journal_publication_claimed": false,
+  "novelty_audit": "docs/novelty_revision013/FOCUSED_COMPARISON.md",
+  "preceding_revision_retained": "Revision014",
+  "revision": "Revision015",
+  "scientific_method_revision": "Revision012"
+}

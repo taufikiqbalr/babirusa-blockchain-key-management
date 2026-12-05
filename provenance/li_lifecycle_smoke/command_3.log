@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "runs": [
+    {
+      "run": "validation001",
+      "records": 2880,
+      "proofs": {
+        "status": "NOT_AVAILABLE",
+        "limitation": "This retained run has aggregate decision counts without public proof transcripts. Counts match CSV/summary/scenario cardinalities; individual historical proof decisions cannot be reconstructed."
+      }
+    },
+    {
+      "run": "validation002",
+      "records": 2880,
+      "proofs": {
+        "status": "PASS",
+        "events": 6720,
+        "signature_verified_proofs": 5760,
+        "accepted_proofs": 3840,
+        "rejected_proofs": 1920,
+        "denied_challenge_requests": 960,
+        "reconstructed_endpoint_counts": {
+          "registered_current_acceptances": 960,
+          "old_binding_accepted_before_global_rotation": 960,
+          "old_binding_rejected_after_global_rotation": 960,
+          "rotated_current_acceptances": 960,
+          "old_binding_accepted_before_global_revocation": 960,
+          "binding_rejected_after_global_revocation": 960,
+          "new_challenge_rejected_after_revocation": 960
+        },
+        "checks": [
+          "Every supplied record equals the corresponding signed journal record.",
+          "Every proof signature independently verified.",
+          "Challenge identity/network/service/home-chain/digest/version and time interval independently checked.",
+          "All observed proof nonces canonical and globally unique.",
+          "Current version and acceptance recomputed from each staged supplied ledger record.",
+          "Verdict fields/rejection reasons and every per-case endpoint count match traces and CSV."
+        ],
+        "limitation": "Successful challenge issuance and historical pending-table insertion are implicit in the source path and recorded proof; not separately attested by these events. No duplicate nonce is present, so historical replay attempts are not evidenced by this trace. Targeted probes test single-use rejection. External finality/freshness is not proven."
+      }
+    }
+  ]
+}

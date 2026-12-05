@@ -1,0 +1,26 @@
+{
+  "change_scope": "Editorial novelty positioning only; no source, data, analysis or experimental changes.",
+  "files": {
+    "Manuscript_Revision013.docx": {
+      "bytes": 3899695,
+      "sha256": "46e120eb2133323c9b8cc52d54d26f75642053bababf3412ccd258d8b75dde66"
+    },
+    "Manuscript_Revision013.pdf": {
+      "bytes": 3400557,
+      "sha256": "2414c22f8ccd38187f09bef9e5022e8499f7dd05e382a1ed077da4830232b1d5"
+    },
+    "Supplementary_Information_Revision013.docx": {
+      "bytes": 9337281,
+      "sha256": "ff759d156cd4ef0c7fefe74e833c6cb1c38119ccb0b23775153e3dee3f358fa7"
+    },
+    "Supplementary_Information_Revision013.pdf": {
+      "bytes": 6073233,
+      "sha256": "72fd8d8ee42b88aa2e983cae3ea46e8456d32facd7d2c9aececded7b395d54ba"
+    }
+  },
+  "journal_publication_claimed": false,
+  "novelty_audit": "docs/novelty_revision013/FOCUSED_COMPARISON.md",
+  "preceding_revision_retained": "Revision012",
+  "revision": "Revision013",
+  "scientific_method_revision": "Revision012"
+}
